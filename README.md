@@ -1,5 +1,7 @@
 # TBI Biomarker Structural Reanalysis
 
+[![CI](https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis/actions/workflows/ci.yml/badge.svg)](https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis/actions/workflows/ci.yml)
+
 A reproducible, code-first reanalysis of the structural bioinformatics in:
 
 > Mohamed MM, El-Absawy EA, Ahmed HM, Hasan ME. Integration of proteomics and
