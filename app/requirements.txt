@@ -1,0 +1,7 @@
+streamlit>=1.37
+biopython>=1.83
+matplotlib>=3.8
+numpy>=1.26
+pandas>=2.0
+requests>=2.31
+reportlab>=4.0
