@@ -106,7 +106,7 @@ recomputed directly:
 
 ## Try the pipeline on your own protein
 
-**Protein Structure Pipeline Explorer** (`app/`) is a Streamlit web app
+**Protein Structure Pipeline Explorer** — **[try it live](https://protein-pipeline-explorer.streamlit.app/)** — is a Streamlit web app (`app/`)
 that runs this repository's workflow on any protein: enter a UniProt
 accession, paste a sequence, or pick GFAP / S100B / UCHL-1 as worked
 examples. It validates the sequence, fetches InterPro domains and
