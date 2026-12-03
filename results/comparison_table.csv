@@ -6,7 +6,7 @@ GFAP buried % (rSASA<0.25),63.89,0.23,discrepant,"Thesis: PredictProtein accessi
 GFAP Ramachandran favoured %,not reported numerically,93.02,n/a,Thesis assessed stereochemistry via SAVES/Ramachandran server plots without a single favoured % in the summary.
 GFAP thesis domains recovered,pfam00038;pfam04732,PF00038;PF04732,match,InterPro member-database signatures (current release) vs thesis CDD/Pfam calls.
 GFAP motif count,4,30,n/a (method differs),Thesis combined PROSITE+MEME+servers; recomputed counts PROSITE pattern hits only.
-GFAP PTM site count,2,not recomputed,n/a,PTM prediction (NetPhos-class servers) not reimplemented; see LIMITATIONS.md.
+GFAP PTM site count,2,15 UniProt-curated (8 experimental); 29 pattern hits,not comparable (evidence class differs),"Thesis counts are NetPhos-class predictions. Recomputed: curated UniProt feature-table sites with ECO evidence codes + PROSITE/sequon pattern predictions, reported separately in ptm_sites.csv. Thesis MotifScan rows: 2 supported by curated evidence, 5 pattern-only, 0 not reproduced."
 S100B helix %,67.39,64.13,close,Thesis: PredictProtein sequence prediction. Recomputed: DSSP-lite on AlphaFold model.
 S100B strand %,0.0,2.17,close,Same method note as helix.
 S100B coil %,32.61,33.7,match,Same method note as helix.
@@ -14,7 +14,7 @@ S100B buried % (rSASA<0.25),66.3,31.52,discrepant,"Thesis: PredictProtein access
 S100B Ramachandran favoured %,not reported numerically,96.67,n/a,Thesis assessed stereochemistry via SAVES/Ramachandran server plots without a single favoured % in the summary.
 S100B thesis domains recovered,cd05027,cd05027,match,InterPro member-database signatures (current release) vs thesis CDD/Pfam calls.
 S100B motif count,8,4,n/a (method differs),Thesis combined PROSITE+MEME+servers; recomputed counts PROSITE pattern hits only.
-S100B PTM site count,3,not recomputed,n/a,PTM prediction (NetPhos-class servers) not reimplemented; see LIMITATIONS.md.
+S100B PTM site count,3,2 UniProt-curated (1 experimental); 3 pattern hits,not comparable (evidence class differs),"Thesis counts are NetPhos-class predictions. Recomputed: curated UniProt feature-table sites with ECO evidence codes + PROSITE/sequon pattern predictions, reported separately in ptm_sites.csv. Thesis MotifScan rows: 0 supported by curated evidence, 2 pattern-only, 0 not reproduced."
 UCHL1 helix %,40.81,39.46,match,Thesis: PredictProtein sequence prediction. Recomputed: DSSP-lite on AlphaFold model.
 UCHL1 strand %,17.94,10.76,discrepant,Same method note as helix.
 UCHL1 coil %,41.26,49.78,discrepant,Same method note as helix.
@@ -22,7 +22,7 @@ UCHL1 buried % (rSASA<0.25),57.4,56.95,match,"Thesis: PredictProtein accessibili
 UCHL1 Ramachandran favoured %,not reported numerically,90.95,n/a,Thesis assessed stereochemistry via SAVES/Ramachandran server plots without a single favoured % in the summary.
 UCHL1 thesis domains recovered,cd09616,cd09616,match,InterPro member-database signatures (current release) vs thesis CDD/Pfam calls.
 UCHL1 motif count,1,11,n/a (method differs),Thesis combined PROSITE+MEME+servers; recomputed counts PROSITE pattern hits only.
-UCHL1 PTM site count,1,not recomputed,n/a,PTM prediction (NetPhos-class servers) not reimplemented; see LIMITATIONS.md.
+UCHL1 PTM site count,1,5 UniProt-curated (4 experimental); 11 pattern hits,not comparable (evidence class differs),"Thesis counts are NetPhos-class predictions. Recomputed: curated UniProt feature-table sites with ECO evidence codes + PROSITE/sequon pattern predictions, reported separately in ptm_sites.csv. Thesis MotifScan rows: 0 supported by curated evidence, 3 pattern-only, 0 not reproduced."
 UCHL-1 catalytic triad residues (90/161/176),Cys90/His161/Asp176,Cys90=C/His161=H/Asp176=D,match,Direct sequence check on NP_004172.2.
 STRING GFAP-S100B combined score,0.925,0.897,close,"Thesis used STRING v11.5; STRING is a living database, scores drift between releases."
 TM-score > 0.99 for best models,>0.99,"self TM = 1.0, 1.0, 1.0",reinterpreted,"Thesis TM-scores compared top predicted models of the same protein with each other (model agreement), not against an experimental reference. Self TM is 1.0 by construction; cross-protein TM-scores are in tm_score_matrix.csv."
@@ -37,3 +37,9 @@ Thesis evaluation workbook traceability,model ranking from RMSD/TM-score/C-score
 GFAP InterPro signatures 2022 vs current,11 signatures (2022 TSV),10 signatures (current API); lost: PTHR45652:SF9; gained: none,close,"Member-database signatures only; drift is database evolution, not error."
 S100B InterPro signatures 2022 vs current,11 signatures (2022 TSV),11 signatures (current API); lost: none; gained: none,close,"Member-database signatures only; drift is database evolution, not error."
 UCHL-1 InterPro signatures 2022 vs current,8 signatures (2022 TSV),8 signatures (current API); lost: PTHR10589:SF19; gained: PS52048,close,"Member-database signatures only; drift is database evolution, not error."
+GFAP structural classification (CATH/SUPERFAMILY),thesis SCOP/CATH/SUPERFAMILY table,"CATH 1.20.5.1160; 1.20.5.170; 1.20.5.500; SUPERFAMILY SSF64593 Intermediate filament protein, coiled coil region",match,5/5 current assignments appear in the thesis motifs table (CATH codes / SUPERFAMILY names parsed from it). Full hierarchy in classification.csv.
+S100B structural classification (CATH/SUPERFAMILY),thesis SCOP/CATH/SUPERFAMILY table,CATH 1.10.238.10; SUPERFAMILY SSF47473 EF-hand,match,2/2 current assignments appear in the thesis motifs table (CATH codes / SUPERFAMILY names parsed from it). Full hierarchy in classification.csv.
+UCHL1 structural classification (CATH/SUPERFAMILY),thesis SCOP/CATH/SUPERFAMILY table,CATH 3.40.532.10; SUPERFAMILY SSF54001 Cysteine proteinases,match,2/2 current assignments appear in the thesis motifs table (CATH codes / SUPERFAMILY names parsed from it). Full hierarchy in classification.csv.
+S100B ESMFold vs AlphaFold TM-score (full),not in thesis (ESMFold postdates it),"TM 0.9548, RMSD 0.852 A, SS agreement 98.91%",new evidence,Independent-method agreement (single-sequence LM vs MSA-based AF). High TM = two unrelated methods converge on the fold; it does not validate against experiment. Mean pLDDT ESMFold 85.02 vs AlphaFold 91.41; per-residue pLDDT correlation 0.481.
+UCHL1 ESMFold vs AlphaFold TM-score (full),not in thesis (ESMFold postdates it),"TM 0.9742, RMSD 1.002 A, SS agreement 96.86%",new evidence,Independent-method agreement (single-sequence LM vs MSA-based AF). High TM = two unrelated methods converge on the fold; it does not validate against experiment. Mean pLDDT ESMFold 89.41 vs AlphaFold 93.6; per-residue pLDDT correlation 0.883.
+GFAP ESMFold vs AlphaFold TM-score (68-376),not in thesis (ESMFold postdates it),"TM 0.4807, RMSD 4.589 A, SS agreement 98.06%",new evidence,Independent-method agreement (single-sequence LM vs MSA-based AF). High TM = two unrelated methods converge on the fold; it does not validate against experiment. Mean pLDDT ESMFold 78.22 vs AlphaFold 91.45; per-residue pLDDT correlation 0.854.

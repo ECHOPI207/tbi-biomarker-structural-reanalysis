@@ -1,0 +1,78 @@
+protein,source,feature_type,start,end,description,mod_class,evidence_codes,evidence_sources,pattern_id,matched
+GFAP,uniprot_curated,Modified residue,7,7,Phosphothreonine; by AURKB and ROCK1,phosphorylation,ECO:0000269,PubMed:12686604;PubMed:9099667,,
+GFAP,uniprot_curated,Modified residue,12,12,Omega-N-methylarginine,methylation,ECO:0000250,UniProtKB:P03995,,
+GFAP,uniprot_curated,Modified residue,13,13,Phosphoserine; by AURKB and ROCK1,phosphorylation,ECO:0000269,PubMed:12686604;PubMed:9099667,,
+GFAP,uniprot_curated,Modified residue,30,30,Citrulline,citrullination,ECO:0000269,PubMed:23828821,,
+GFAP,uniprot_curated,Modified residue,36,36,Citrulline,citrullination,ECO:0000269,PubMed:23828821,,
+GFAP,uniprot_curated,Modified residue,38,38,Phosphoserine; by AURKB and ROCK1,phosphorylation,ECO:0000269,PubMed:12686604;PubMed:9099667,,
+GFAP,uniprot_curated,Modified residue,82,82,Phosphoserine,phosphorylation,ECO:0000250,UniProtKB:P47819,,
+GFAP,uniprot_curated,Modified residue,110,110,Phosphothreonine,phosphorylation,ECO:0000250,UniProtKB:P47819,,
+GFAP,uniprot_curated,Modified residue,150,150,Phosphothreonine,phosphorylation,ECO:0000250,UniProtKB:P47819,,
+GFAP,uniprot_curated,Modified residue,270,270,Citrulline,citrullination,ECO:0000269,PubMed:23828821,,
+GFAP,uniprot_curated,Modified residue,323,323,Phosphoserine,phosphorylation,ECO:0000250,UniProtKB:P47819,,
+GFAP,uniprot_curated,Modified residue,383,383,Phosphothreonine,phosphorylation,ECO:0000250,UniProtKB:P47819,,
+GFAP,uniprot_curated,Modified residue,385,385,Phosphoserine,phosphorylation,ECO:0000250,UniProtKB:P47819,,
+GFAP,uniprot_curated,Modified residue,406,406,Citrulline,citrullination,ECO:0000269,PubMed:23828821,,
+GFAP,uniprot_curated,Modified residue,416,416,Citrulline,citrullination,ECO:0000269,PubMed:23828821,,
+S100B,uniprot_curated,Modified residue,2,2,Blocked amino end (Ser); alternate,other,ECO:0000269,PubMed:4031854,,
+S100B,uniprot_curated,Modified residue,2,2,N-acetylserine; alternate,acetylation,ECO:0000250,UniProtKB:P02638,,
+UCHL1,uniprot_curated,Modified residue,1,1,N-acetylmethionine,acetylation,ECO:0000269,PubMed:37316325,,
+UCHL1,uniprot_curated,Modified residue,125,125,Phosphoserine,phosphorylation,ECO:0000250,UniProtKB:Q00981,,
+UCHL1,uniprot_curated,Lipidation,220,220,S-farnesyl cysteine,lipidation,ECO:0000269,PubMed:19261853,,
+UCHL1,uniprot_curated,Modified residue,1,1,N-acetylmethionine,acetylation,ECO:0000269,PubMed:37316325,,
+UCHL1,uniprot_curated,Modified residue,1,1,N-acetylmethionine,acetylation,ECO:0000269,PubMed:37316325,,
+GFAP,pattern_prediction,PROSITE/sequon pattern,303,306,N-glycosylation site.,glycosylation,,,ASN_GLYCOSYLATION,NESL
+GFAP,pattern_prediction,PROSITE/sequon pattern,4,7,cAMP- and cGMP-dependent protein kinase phosphorylation site.,phosphorylation,,,CAMP_PHOSPHO_SITE,RRIT
+GFAP,pattern_prediction,PROSITE/sequon pattern,79,82,cAMP- and cGMP-dependent protein kinase phosphorylation site.,phosphorylation,,,CAMP_PHOSPHO_SITE,RFAS
+GFAP,pattern_prediction,PROSITE/sequon pattern,107,110,cAMP- and cGMP-dependent protein kinase phosphorylation site.,phosphorylation,,,CAMP_PHOSPHO_SITE,KEPT
+GFAP,pattern_prediction,PROSITE/sequon pattern,189,192,cAMP- and cGMP-dependent protein kinase phosphorylation site.,phosphorylation,,,CAMP_PHOSPHO_SITE,KIES
+GFAP,pattern_prediction,PROSITE/sequon pattern,390,393,cAMP- and cGMP-dependent protein kinase phosphorylation site.,phosphorylation,,,CAMP_PHOSPHO_SITE,RETS
+GFAP,pattern_prediction,PROSITE/sequon pattern,397,400,cAMP- and cGMP-dependent protein kinase phosphorylation site.,phosphorylation,,,CAMP_PHOSPHO_SITE,KSVS
+UCHL1,pattern_prediction,PROSITE/sequon pattern,15,18,cAMP- and cGMP-dependent protein kinase phosphorylation site.,phosphorylation,,,CAMP_PHOSPHO_SITE,KVLS
+UCHL1,pattern_prediction,PROSITE/sequon pattern,202,205,cAMP- and cGMP-dependent protein kinase phosphorylation site.,phosphorylation,,,CAMP_PHOSPHO_SITE,REFT
+GFAP,pattern_prediction,PROSITE/sequon pattern,68,70,Protein kinase C phosphorylation site.,phosphorylation,,,PKC_PHOSPHO_SITE,SER
+GFAP,pattern_prediction,PROSITE/sequon pattern,134,136,Protein kinase C phosphorylation site.,phosphorylation,,,PKC_PHOSPHO_SITE,SAR
+GFAP,pattern_prediction,PROSITE/sequon pattern,150,152,Protein kinase C phosphorylation site.,phosphorylation,,,PKC_PHOSPHO_SITE,TVR
+GFAP,pattern_prediction,PROSITE/sequon pattern,298,300,Protein kinase C phosphorylation site.,phosphorylation,,,PKC_PHOSPHO_SITE,SLR
+GFAP,pattern_prediction,PROSITE/sequon pattern,337,339,Protein kinase C phosphorylation site.,phosphorylation,,,PKC_PHOSPHO_SITE,SLK
+GFAP,pattern_prediction,PROSITE/sequon pattern,365,367,Protein kinase C phosphorylation site.,phosphorylation,,,PKC_PHOSPHO_SITE,TYR
+S100B,pattern_prediction,PROSITE/sequon pattern,19,21,Protein kinase C phosphorylation site.,phosphorylation,,,PKC_PHOSPHO_SITE,SGR
+UCHL1,pattern_prediction,PROSITE/sequon pattern,76,78,Protein kinase C phosphorylation site.,phosphorylation,,,PKC_PHOSPHO_SITE,SPK
+UCHL1,pattern_prediction,PROSITE/sequon pattern,121,123,Protein kinase C phosphorylation site.,phosphorylation,,,PKC_PHOSPHO_SITE,TEK
+UCHL1,pattern_prediction,PROSITE/sequon pattern,205,207,Protein kinase C phosphorylation site.,phosphorylation,,,PKC_PHOSPHO_SITE,TER
+GFAP,pattern_prediction,PROSITE/sequon pattern,16,19,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SSGE
+GFAP,pattern_prediction,PROSITE/sequon pattern,48,51,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,TRVD
+GFAP,pattern_prediction,PROSITE/sequon pattern,82,85,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SYIE
+GFAP,pattern_prediction,PROSITE/sequon pattern,192,195,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SLEE
+GFAP,pattern_prediction,PROSITE/sequon pattern,240,243,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,TQYE
+GFAP,pattern_prediction,PROSITE/sequon pattern,323,326,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SYQE
+GFAP,pattern_prediction,PROSITE/sequon pattern,337,340,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SLKD
+GFAP,pattern_prediction,PROSITE/sequon pattern,392,395,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,TSLD
+GFAP,pattern_prediction,PROSITE/sequon pattern,398,401,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SVSE
+GFAP,pattern_prediction,PROSITE/sequon pattern,424,427,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SKQE
+S100B,pattern_prediction,PROSITE/sequon pattern,2,5,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SELE
+S100B,pattern_prediction,PROSITE/sequon pattern,19,22,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SGRE
+UCHL1,pattern_prediction,PROSITE/sequon pattern,119,122,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SETE
+UCHL1,pattern_prediction,PROSITE/sequon pattern,125,128,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SPED
+UCHL1,pattern_prediction,PROSITE/sequon pattern,188,191,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,SSED
+UCHL1,pattern_prediction,PROSITE/sequon pattern,205,208,Casein kinase II phosphorylation site.,phosphorylation,,,CK2_PHOSPHO_SITE,TERE
+GFAP,pattern_prediction,PROSITE/sequon pattern,24,29,N-myristoylation site.,myristoylation,,,MYRISTYL,GLAPGR
+GFAP,pattern_prediction,PROSITE/sequon pattern,34,39,N-myristoylation site.,myristoylation,,,MYRISTYL,GTRLSL
+GFAP,pattern_prediction,PROSITE/sequon pattern,56,61,N-myristoylation site.,myristoylation,,,MYRISTYL,GALNAG
+GFAP,pattern_prediction,PROSITE/sequon pattern,301,306,N-myristoylation site.,myristoylation,,,MYRISTYL,GTNESL
+UCHL1,pattern_prediction,PROSITE/sequon pattern,87,92,N-myristoylation site.,myristoylation,,,MYRISTYL,GNSCGT
+UCHL1,pattern_prediction,PROSITE/sequon pattern,94,99,N-myristoylation site.,myristoylation,,,MYRISTYL,GLIHAV
+GFAP,pattern_prediction,PROSITE/sequon pattern,27,30,Amidation site.,amidation,,,AMIDATION,PGRR
+GFAP,pattern_prediction,PROSITE/sequon pattern,303,305,N-glycosylation sequon (N-X-S/T),glycosylation,,,N-GLYC-SEQUON,NES
+GFAP,thesis_motifscan,thesis pattern claim,27,30,Amidation site.,amidation,,,,pattern-only
+GFAP,thesis_motifscan,thesis pattern claim,303,306,N-glycosylation site,glycosylation,,,,pattern-only
+GFAP,thesis_motifscan,thesis pattern claim,4,7,CAMP and CGMP-dependent protein kinase phosphorylation site,phosphorylation,,,,supported
+GFAP,thesis_motifscan,thesis pattern claim,16,19,Casein Kinase II Phosphorylation site,phosphorylation,,,,supported
+GFAP,thesis_motifscan,thesis pattern claim,24,29,N-myristoylation site,myristoylation,,,,pattern-only
+GFAP,thesis_motifscan,thesis pattern claim,68,70,Protien Kinase C Phosphorylation site,phosphorylation,,,,pattern-only
+GFAP,thesis_motifscan,thesis pattern claim,316,324,Tyrosine Kinase Phosphorylation site,phosphorylation,,,,pattern-only
+S100B,thesis_motifscan,thesis pattern claim,2,5,Casein Kinase II phosphorylation site,phosphorylation,,,,pattern-only
+S100B,thesis_motifscan,thesis pattern claim,19,21,Protein Kinase C phosphorylation site,phosphorylation,,,,pattern-only
+UCHL1,thesis_motifscan,thesis pattern claim,119,122,Casein Kinase II Phosphorylation site,phosphorylation,,,,pattern-only
+UCHL1,thesis_motifscan,thesis pattern claim,87,92,N-myristoylation site,myristoylation,,,,pattern-only
+UCHL1,thesis_motifscan,thesis pattern claim,76,78,Protein Kinase C phosphorylation site,phosphorylation,,,,pattern-only

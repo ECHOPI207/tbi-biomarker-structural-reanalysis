@@ -1,0 +1,4 @@
+protein,thesis_ptm_count,uniprot_curated_sites,uniprot_experimental_sites,pattern_prediction_hits,thesis_motifscan_rows,thesis_supported,thesis_pattern_only,thesis_not_reproduced
+GFAP,2,15,8,29,7,2,5,0
+S100B,3,2,1,3,2,0,2,0
+UCHL1,1,5,4,11,3,0,3,0

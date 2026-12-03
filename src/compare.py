@@ -77,8 +77,24 @@ def main():
         n_motif = len([m for m in motifs if m["protein"] == name])
         add(f"{name} motif count", t["motifs"], n_motif, "n/a (method differs)",
             "Thesis combined PROSITE+MEME+servers; recomputed counts PROSITE pattern hits only.")
-        add(f"{name} PTM site count", t["ptms"], "not recomputed", "n/a",
-            "PTM prediction (NetPhos-class servers) not reimplemented; see LIMITATIONS.md.")
+        ptm_sum = {r["protein"]: r for r in read_csv(RESULTS / "ptm_summary.csv")} \
+            if (RESULTS / "ptm_summary.csv").exists() else {}
+        if name in ptm_sum:
+            ps = ptm_sum[name]
+            add(f"{name} PTM site count", t["ptms"],
+                f"{ps['uniprot_curated_sites']} UniProt-curated "
+                f"({ps['uniprot_experimental_sites']} experimental); "
+                f"{ps['pattern_prediction_hits']} pattern hits",
+                "not comparable (evidence class differs)",
+                "Thesis counts are NetPhos-class predictions. Recomputed: curated "
+                "UniProt feature-table sites with ECO evidence codes + PROSITE/sequon "
+                "pattern predictions, reported separately in ptm_sites.csv. "
+                f"Thesis MotifScan rows: {ps['thesis_supported']} supported by curated "
+                f"evidence, {ps['thesis_pattern_only']} pattern-only, "
+                f"{ps['thesis_not_reproduced']} not reproduced.")
+        else:
+            add(f"{name} PTM site count", t["ptms"], "not recomputed", "n/a",
+                "Run src/ptm.py to populate ptm_summary.csv.")
 
     # UCHL-1 catalytic triad check on the fetched sequence
     seq = seqs["UCHL1"]
@@ -185,6 +201,40 @@ def main():
                 f"lost: {r['only_in_thesis_era'] or 'none'}; gained: {r['only_in_current'] or 'none'}",
                 "close",
                 "Member-database signatures only; drift is database evolution, not error.")
+
+    # --- SCOP/CATH classification (extension) ---
+    cls_path = RESULTS / "classification.csv"
+    if cls_path.exists():
+        cls = read_csv(cls_path)
+        for name in PROTEINS:
+            sub = [r for r in cls if r["protein"] == name]
+            cath = sorted({r["accession"].replace("G3DSA:", "") for r in sub
+                           if r["source_db"] == "cathgene3d"})
+            ssf = sorted({f"{r['accession']} {r['name']}" for r in sub
+                          if r["source_db"] == "ssf"})
+            n_thesis = sum(1 for r in sub if r["in_thesis"] == "True")
+            add(f"{name} structural classification (CATH/SUPERFAMILY)",
+                "thesis SCOP/CATH/SUPERFAMILY table",
+                f"CATH {'; '.join(cath)}; SUPERFAMILY {'; '.join(ssf)}",
+                "match" if n_thesis == len(sub) and sub else "close",
+                f"{n_thesis}/{len(sub)} current assignments appear in the thesis "
+                "motifs table (CATH codes / SUPERFAMILY names parsed from it). "
+                "Full hierarchy in classification.csv.")
+
+    # --- ESMFold independent-method agreement (extension) ---
+    esm_path = RESULTS / "esmfold_comparison.csv"
+    if esm_path.exists():
+        for r in read_csv(esm_path):
+            add(f"{r['protein']} ESMFold vs AlphaFold TM-score ({r['residue_range']})",
+                "not in thesis (ESMFold postdates it)",
+                f"TM {r['tm_score_norm_alphafold']}, RMSD {r['rmsd']} A, "
+                f"SS agreement {r['ss_agreement_pct']}%",
+                "new evidence",
+                "Independent-method agreement (single-sequence LM vs MSA-based AF). "
+                "High TM = two unrelated methods converge on the fold; it does not "
+                "validate against experiment. Mean pLDDT ESMFold "
+                f"{r['mean_plddt_esmfold']} vs AlphaFold {r['mean_plddt_alphafold']}; "
+                f"per-residue pLDDT correlation {r['plddt_correlation']}.")
 
     with open(RESULTS / "comparison_table.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["metric", "thesis_value", "recomputed_value",

@@ -1,0 +1,10 @@
+protein,source_db,accession,name,start,end,score,cath_class,cath_architecture,cath_topology,cath_homologous_superfamily,in_thesis
+GFAP,cathgene3d,G3DSA:1.20.5.1160,Vasodilator-stimulated phosphoprotein,105,217,1.2e-28,1 Mainly Alpha,1.20 Up-down Bundle,1.20.5 Single alpha-helices involved in coiled-coils or other helix-helix interfaces,1.20.5.1160,True
+GFAP,cathgene3d,G3DSA:1.20.5.170,,298,377,3.3e-28,1 Mainly Alpha,1.20 Up-down Bundle,1.20.5 Single alpha-helices involved in coiled-coils or other helix-helix interfaces,1.20.5.170,True
+GFAP,cathgene3d,G3DSA:1.20.5.500,Single helix bin,229,297,3.5e-27,1 Mainly Alpha,1.20 Up-down Bundle,1.20.5 Single alpha-helices involved in coiled-coils or other helix-helix interfaces,1.20.5.500,True
+GFAP,ssf,SSF64593,"Intermediate filament protein, coiled coil region",68,104,3.3e-13,,,,,True
+GFAP,ssf,SSF64593,"Intermediate filament protein, coiled coil region",294,372,2.09e-23,,,,,True
+S100B,cathgene3d,G3DSA:1.10.238.10,EF-hand,1,92,1.3e-32,1 Mainly Alpha,1.10 Orthogonal Bundle,1.10.238,1.10.238.10,True
+S100B,ssf,SSF47473,EF-hand,1,89,2.77e-24,,,,,True
+UCHL1,cathgene3d,G3DSA:3.40.532.10,"Peptidase C12, ubiquitin carboxyl-terminal hydrolase",1,223,1.6e-81,3 Alpha Beta,3.40 3-Layer(aba) Sandwich,3.40.532 Thiolase-related,3.40.532.10,True
+UCHL1,ssf,SSF54001,Cysteine proteinases,3,221,2.42e-76,,,,,True

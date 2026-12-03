@@ -31,6 +31,9 @@ the AlphaFold Database, and each analysis is a small documented module.
 | TM-scores > 0.99 | claimed | reinterpreted: model-vs-model agreement, not accuracy vs experiment | — |
 | GFAP conserved region 367–398 | entropy 0.0000 | overlapping low-entropy run 352–371 (H=0.008 bits) | match (partial overlap) |
 | S100B conserved region 22–38 | entropy 0.0199 | mean H = 0.184 bits over 22–38, no ≥5-residue run under 0.2 | discrepant |
+| PTM sites (GFAP / S100B / UCHL-1) | 2 / 3 / 1 predicted | 15 / 2 / 5 UniProt-curated (8 / 1 / 4 experimental) + 29 / 3 / 11 pattern hits | evidence classes differ — see below |
+| CATH classification | thesis table | GFAP 1.20.5.1160/.170/.500; S100B 1.10.238.10; UCHL-1 3.40.532.10 | match (all in thesis table) |
+| ESMFold vs AlphaFold TM | not in thesis | S100B 0.955 · UCHL-1 0.974 · GFAP rod 0.481 | new evidence |
 
 The full row-by-row audit is in `results/comparison_table.csv`, and every
 disagreement is analysed in `docs/discrepancies.md`. The single most
@@ -87,6 +90,19 @@ recomputed directly:
 - **Domains & motifs**: InterPro REST (Pfam/CDD/PROSITE/…) and a local
   PROSITE pattern scan (1,311 patterns; 30/4/11 hits).
 - **Network**: STRING API (H. sapiens) — 3 edges, 109 enrichment rows.
+- **PTM sites**: UniProt feature tables (MOD_RES/LIPID/CARBOHYD/DISULFID/
+  CROSSLNK with ECO evidence codes) plus PROSITE PTM-pattern and
+  N-glycosylation-sequon scans. Curated and predicted sites are reported
+  as separate evidence classes in `results/ptm_sites.csv`; of the thesis's
+  12 MotifScan PTM-pattern rows, 2 are supported by curated evidence at
+  the same locus and 10 remain pattern-only.
+- **Structural classification**: CATH-Gene3D and SUPERFAMILY (SCOP)
+  assignments via InterPro, with full CATH hierarchy. Every current
+  assignment appears in the thesis's own classification table.
+- **ESMFold**: ESM Atlas fold API models compared with AlphaFold by
+  TM-score/RMSD, pLDDT correlation and secondary-structure agreement.
+  GFAP full length (432 aa) exceeds the API's 400-aa limit (HTTP 413);
+  the rod domain (68–376) was folded instead.
 
 ## Workflow
 
@@ -120,7 +136,7 @@ docs/       discrepancies.md — where recomputation and thesis disagree, and wh
 See `LIMITATIONS.md`. In short: AlphaFold models are predictions, not
 experimental structures; DSSP-lite simplifies bridge detection; burial
 thresholds are conventions; ortholog sets differ from the thesis's BLAST
-homologs; PTM site prediction was not reimplemented; and STRING/InterPro
+homologs; PTM pattern hits are predictions, not measurements; and STRING/InterPro
 are living databases whose answers drift between releases.
 
 ## Citation

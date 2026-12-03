@@ -97,7 +97,7 @@ curated). PROSITE pattern scan alone: GFAP 30, S100B 4, UCHL-1 11 raw
 pattern matches, dominated by generic phosphorylation-site patterns
 (PKC/CK2/cAMP sites). The counts measure different things; the thesis
 numbers are curated functional motifs, ours are unfiltered pattern hits.
-PTM site counts (thesis 2/3/1) were not recomputed.
+PTM site counts (thesis 2/3/1) are analysed in §12.
 
 ## 7. Items that reproduced exactly
 
@@ -193,3 +193,49 @@ S100B's UniProt accession is **P04271**. An earlier data package for this
 work listed P31949, which is S100-A11, a different protein (105 aa); the
 error was caught because the P31949 AlphaFold model has 105 residues
 against the 92-aa RefSeq sequence. All results here use P04271.
+
+## 12. PTM sites: curated evidence vs pattern predictions
+
+The thesis PTM counts (GFAP 2, S100B 3, UCHL-1 1) came from prediction
+servers. Recomputation splits the question into two evidence classes
+(`results/ptm_sites.csv`, `results/ptm_summary.csv`):
+
+- **UniProt-curated sites**: GFAP 15 (8 with experimental evidence,
+  ECO:0000269 — including AURKB/ROCK1 phosphorylation at Thr7/Ser13/
+  Ser38 and citrullination at Arg30/36/270/406/416), S100B 2 (1
+  experimental), UCHL-1 5 (4 experimental, including S-farnesyl Cys220).
+- **Pattern predictions**: 29 / 3 / 11 PROSITE-PTM + sequon hits —
+  unfiltered, dominated by generic kinase patterns, and not comparable
+  to curated counts.
+- **Thesis MotifScan rows** (12 PTM-pattern claims parsed from the
+  thesis motifs table): 2 supported by a curated site of the same class
+  within ±3 residues (GFAP cAMP/cGMP-kinase 4–7 and CK2 16–19, both
+  landing on the experimentally evidenced N-terminal phosphorylation
+  cluster), 10 pattern-only, 0 not-reproduced. The thesis's amidation,
+  N-glycosylation and N-myristoylation pattern claims for GFAP have no
+  curated support; GFAP is cytosolic, so an N-glycosylation sequon hit
+  is a pattern artifact, not a plausible modification.
+
+## 13. Structural classification (CATH / SCOP)
+
+Current InterPro assignments reproduce the thesis table exactly:
+GFAP CATH 1.20.5.1160 / 1.20.5.170 / 1.20.5.500 (Mainly Alpha, Up-down
+Bundle) and SUPERFAMILY SSF64593 (intermediate filament coiled coil);
+S100B CATH 1.10.238.10 (EF-hand) and SSF47473; UCHL-1 CATH 3.40.532.10
+(Peptidase C12) and SSF54001 (Cysteine proteinases). The thesis table
+additionally lists a GFAP 1.10.287.1490 (Helix Hairpins) CATH hit from
+a structural relative (4iloA00) that current Gene3D does not assign to
+GFAP itself — a relative's classification, not GFAP's.
+
+## 14. ESMFold vs AlphaFold: independent-method agreement
+
+ESMFold (single-sequence LM) vs AlphaFold DB v6: S100B TM 0.955
+(RMSD 0.85 Å), UCHL-1 TM 0.974 (1.00 Å) — two unrelated methods
+converge on the same folds, the honest modern form of the thesis's
+model-agreement claim. The GFAP rod (68–376; full length exceeds the
+ESM Atlas 400-aa limit) diverges: TM 0.481, RMSD 4.59 Å, despite 98%
+secondary-structure agreement and pLDDT correlation 0.85 — the two
+models place the coiled-coil rod with different curvature/register.
+For a repetitive helical rod this is the expected failure mode of
+global TM on long helices, and it flags GFAP's rod geometry — not its
+fold class — as the genuinely uncertain part of both models.

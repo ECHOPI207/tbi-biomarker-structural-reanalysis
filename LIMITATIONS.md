@@ -30,10 +30,14 @@
 7. **Living databases drift.** InterPro, STRING and PROSITE results are
    snapshots of the releases current at run time (URLs and dates in
    `data/*_provenance.json`); the thesis used STRING v11.5-era data.
-8. **PTM sites were not recomputed.** The thesis PTM counts came from
-   dedicated predictors (NetPhos-class servers); reimplementing them was
-   out of scope. PROSITE pattern hits (many are phosphorylation-site
-   patterns) are reported instead and are not equivalent.
+8. **PTM evidence classes are not interchangeable.** Curated UniProt
+   sites carry literature evidence (ECO codes reported per site);
+   PROSITE/sequon pattern hits are unfiltered predictions with high
+   false-positive rates and are reported separately. Neither reproduces
+   the thesis's NetPhos-class predictor counts, and UniProt curation is
+   itself incomplete (absence of a curated site is not evidence of
+   absence). Alternate N-terminal processing annotations can duplicate
+   a position (UCHL-1 Met1).
 9. **TM-scores here do not validate the thesis model ranking.** The thesis
    ranked nine predictors × four refiners from hand-transcribed server
    metrics; this reanalysis has one model per protein. It establishes what
@@ -50,3 +54,16 @@
     16-model sample per protein because all-pairs TM-align is too slow.
     The AlphaFold DB reference favours AlphaFold-lineage models in the
     ranking test.
+
+12. **ESMFold comparison limits.** ESMFold is a single-sequence model;
+    agreement with AlphaFold measures method convergence, not accuracy
+    against experiment. GFAP could only be folded as the rod domain
+    (68–376) because the ESM Atlas API rejects sequences over 400 aa;
+    the rod's low TM (0.481) reflects coiled-coil geometry/register
+    divergence between the two models despite 98% secondary-structure
+    agreement, and TM-scores on long repetitive helices are sensitive
+    to small curvature differences.
+13. **Classification is database assignment, not structure determination.**
+    CATH-Gene3D and SUPERFAMILY assignments are HMM/profile matches
+    against known domains; they classify the fold family, they do not
+    validate the AlphaFold model's local geometry.

@@ -1,0 +1,4 @@
+protein,residue_range,n_residues,tm_score_norm_esmfold,tm_score_norm_alphafold,rmsd,mean_plddt_esmfold,mean_plddt_alphafold,plddt_correlation,ss_agreement_pct
+S100B,full,92,0.9548,0.9548,0.852,85.02,91.41,0.481,98.91
+UCHL1,full,223,0.9742,0.9742,1.002,89.41,93.6,0.883,96.86
+GFAP,68-376,309,0.4807,0.4807,4.589,78.22,91.45,0.854,98.06
