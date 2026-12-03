@@ -5,7 +5,7 @@
     "uniprot": "P14136",
     "length": 432,
     "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_002046.1&rettype=fasta&retmode=text",
-    "retrieved_utc": "2026-12-03T18:10:24.808439+00:00",
+    "retrieved_utc": "2026-12-03T19:51:15.143739+00:00",
     "ncbi_header": ">NP_002046.1 glial fibrillary acidic protein isoform 1 [Homo sapiens]"
   },
   {
@@ -14,7 +14,7 @@
     "uniprot": "P04271",
     "length": 92,
     "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_006263.1&rettype=fasta&retmode=text",
-    "retrieved_utc": "2026-12-03T18:10:25.218170+00:00",
+    "retrieved_utc": "2026-12-03T19:51:15.752296+00:00",
     "ncbi_header": ">NP_006263.1 protein S100-B [Homo sapiens]"
   },
   {
@@ -23,7 +23,7 @@
     "uniprot": "P09936",
     "length": 223,
     "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_004172.2&rettype=fasta&retmode=text",
-    "retrieved_utc": "2026-12-03T18:10:25.976955+00:00",
+    "retrieved_utc": "2026-12-03T19:51:16.343875+00:00",
     "ncbi_header": ">NP_004172.2 ubiquitin carboxyl-terminal hydrolase isozyme L1 [Homo sapiens]"
   }
 ]

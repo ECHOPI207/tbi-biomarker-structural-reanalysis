@@ -7,7 +7,7 @@
     "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P14136-F1-model_v6.pdb",
     "n_ca_atoms": 432,
     "mean_plddt": 79.99,
-    "retrieved_utc": "2026-12-03T18:10:28.346033+00:00"
+    "retrieved_utc": "2026-12-03T19:51:18.648681+00:00"
   },
   {
     "protein": "S100B",
@@ -17,7 +17,7 @@
     "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P04271-F1-model_v6.pdb",
     "n_ca_atoms": 92,
     "mean_plddt": 91.41,
-    "retrieved_utc": "2026-12-03T18:10:29.606954+00:00"
+    "retrieved_utc": "2026-12-03T19:51:20.055306+00:00"
   },
   {
     "protein": "UCHL1",
@@ -27,6 +27,6 @@
     "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P09936-F1-model_v6.pdb",
     "n_ca_atoms": 223,
     "mean_plddt": 93.6,
-    "retrieved_utc": "2026-12-03T18:10:31.683165+00:00"
+    "retrieved_utc": "2026-12-03T19:51:21.863868+00:00"
   }
 ]

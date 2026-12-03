@@ -108,9 +108,7 @@ def domain_panels():
     cmd.color(GREY, "S100B")
     cmd.color(TEAL, "S100B and resi 4-47")
     cmd.color(VIOLET, "S100B and resi 49-84")
-    cmd.show("spheres", "S100B and resi 62-74 and name CA")
-    cmd.color(ORANGE, "S100B and resi 62-74 and name CA")
-    cmd.set("sphere_scale", 0.45)
+    cmd.color(ORANGE, "S100B and resi 62-74")
     cmd.orient("S100B"); cmd.zoom("S100B", buffer=4)
     out = TMP / "domain_S100B.png"; render(out); paths.append(out)
 
@@ -123,15 +121,12 @@ def domain_panels():
         cmd.show("sticks", f"UCHL1 and resi {resi}")
         cmd.show("spheres", f"UCHL1 and resi {resi} and name CA")
         cmd.color(col, f"UCHL1 and resi {resi}")
-    cmd.set("sphere_scale", 0.55)
-    cmd.set("stick_radius", 0.22)
-    cmd.set("label_size", 26)
+    cmd.set("sphere_scale", 0.7)
+    cmd.set("stick_radius", 0.26)
+    cmd.set("label_size", 22)
     cmd.set("label_color", "black")
-    cmd.label("UCHL1 and resi 90 and name CA", "'Cys90'")
-    cmd.label("UCHL1 and resi 161 and name CA", "'His161'")
-    cmd.label("UCHL1 and resi 176 and name CA", "'Asp176'")
-    cmd.orient("UCHL1"); cmd.zoom("UCHL1", buffer=5)
-    out = TMP / "domain_UCHL1.png"; render(out); paths.append(out)
+    cmd.orient("UCHL1"); cmd.rotate("y", 22); cmd.rotate("x", -8); cmd.zoom("UCHL1", buffer=12)
+    out = TMP / "domain_UCHL1.png"; render(out); annotate_triad(out); paths.append(out)
     return paths
 
 
@@ -149,6 +144,17 @@ def superposition():
     cmd.orient("current"); cmd.zoom("current", buffer=4)
     out = FIG / "superposition_s100b.png"
     render(out, 1700, 1250)
+    im = Image.open(out).convert("RGB")
+    strip = Image.new("RGB", (im.width, 150), "white")
+    d = ImageDraw.Draw(strip)
+    d.rounded_rectangle([60, 52, 130, 98], radius=8, fill=(94, 23, 235))
+    d.text((150, 75), "Current AlphaFold DB model (P04271)", font=font(38), fill=(23, 18, 51), anchor="lm")
+    d.rounded_rectangle([60, 108, 130, 144], radius=8, fill=(14, 124, 134))
+    d.text((150, 126), "Thesis-era AlphaFold model (translucent)", font=font(38), fill=(23, 18, 51), anchor="lm")
+    d.text((im.width - 60, 92), "TM-score 0.9941 · RMSD 0.27 A", font=font(42, True), fill=(23, 18, 51), anchor="rm")
+    canvas = Image.new("RGB", (im.width, im.height + 150), "white")
+    canvas.paste(im, (0, 0)); canvas.paste(strip, (0, im.height))
+    canvas.save(out)
     return out
 
 
@@ -157,7 +163,7 @@ def uchl1_surface():
     with open(ROOT / "results" / "sasa_per_residue.csv") as fh:
         for row in csv.DictReader(fh):
             if row["protein"] == "UCHL1":
-                rsasa[int(row["residue"])] = float(row["rsasa"])
+                rsasa[int(row["position"])] = float(row["rsasa"])
     base_scene("white")
     cmd.load(str(DATA / "P09936.pdb"), "UCHL1")
     for resi, val in rsasa.items():
@@ -170,13 +176,11 @@ def uchl1_surface():
         cmd.show("spheres", f"UCHL1 and resi {resi} and name CA")
         cmd.color(col, f"UCHL1 and resi {resi}")
     cmd.set("sphere_scale", 0.5)
-    cmd.set("label_size", 24); cmd.set("label_color", "black")
-    cmd.label("UCHL1 and resi 90 and name CA", "'Cys90'")
-    cmd.label("UCHL1 and resi 161 and name CA", "'His161'")
-    cmd.label("UCHL1 and resi 176 and name CA", "'Asp176'")
-    cmd.orient("UCHL1"); cmd.zoom("UCHL1", buffer=5)
+    cmd.set("label_size", 22); cmd.set("label_color", "black")
+    cmd.orient("UCHL1"); cmd.rotate("y", 22); cmd.rotate("x", -8); cmd.zoom("UCHL1", buffer=12)
     out = FIG / "uchl1_surface_rsasa.png"
     render(out, 1700, 1250)
+    annotate_surface(out)
     return out
 
 
@@ -190,6 +194,68 @@ def font(size, bold=False):
     return ImageFont.load_default()
 
 
+def autocrop(im, bg, tol=18, pad=25):
+    import numpy as np
+    a = np.asarray(im).astype(int)
+    mask = (abs(a - np.array(bg)).sum(axis=2) > tol)
+    ys, xs = np.where(mask)
+    if len(xs) == 0:
+        return im
+    return im.crop((max(xs.min() - pad, 0), max(ys.min() - pad, 0),
+                    min(xs.max() + pad, im.width), min(ys.max() + pad, im.height)))
+
+
+def _centroid(im, rgb, tol=90):
+    import numpy as np
+    a = np.asarray(im).astype(int)
+    d = abs(a - np.array(rgb)).sum(axis=2)
+    ys, xs = np.where(d < tol)
+    if len(xs) == 0:
+        return None
+    return float(xs.mean()), float(ys.mean())
+
+
+def annotate_triad(path: Path):
+    im = Image.open(path).convert("RGB")
+    d = ImageDraw.Draw(im)
+    marks = [((249, 115, 22), "Cys90", (-210, 90)), ((14, 124, 134), "His161", (90, 120)), ((214, 51, 108), "Asp176", (110, -110))]
+    for rgb, text, (dx, dy) in marks:
+        c = _centroid(im, rgb)
+        if c is None:
+            continue
+        x, y = c
+        tx, ty = x + dx, y + dy
+        d.line([x, y, tx, ty], fill=(23, 18, 51), width=4)
+        d.ellipse([x - 7, y - 7, x + 7, y + 7], fill=(23, 18, 51))
+        d.text((tx, ty), text, font=font(52, True), fill=(23, 18, 51), anchor="mm",
+               stroke_width=6, stroke_fill="white")
+    im.save(path)
+    return path
+
+
+def annotate_surface(path: Path):
+    im = Image.open(path).convert("RGB")
+    strip_h = 170
+    canvas = Image.new("RGB", (im.width, im.height + strip_h), "white")
+    canvas.paste(im, (0, 0))
+    d = ImageDraw.Draw(canvas)
+    x0, y0, x1, y1 = 90, im.height + 45, 760, im.height + 90
+    for i in range(x1 - x0):
+        f = i / (x1 - x0)
+        # dark violet -> violet -> light blue -> pale
+        stops = [(59, 29, 143), (94, 23, 235), (101, 203, 243), (242, 240, 250)]
+        seg = min(int(f * 3), 2); sf = f * 3 - seg
+        col = tuple(int(stops[seg][k] + sf * (stops[seg + 1][k] - stops[seg][k])) for k in range(3))
+        d.line([x0 + i, y0, x0 + i, y1], fill=col)
+    d.rectangle([x0, y0, x1, y1], outline=(23, 18, 51), width=3)
+    d.text((x0, y1 + 38), "buried (rSASA < 0.25)", font=font(34), fill=(23, 18, 51), anchor="lm")
+    d.text((x1, y1 + 38), "exposed", font=font(34), fill=(23, 18, 51), anchor="rm")
+    d.text((im.width - 90, im.height + 70), "catalytic triad in the central cleft", font=font(36, True), fill=(23, 18, 51), anchor="rm")
+    d.text((im.width - 90, im.height + 120), "Cys90 · His161 · Asp176", font=font(34), fill=(90, 85, 112), anchor="rm")
+    canvas.save(path)
+    return path
+
+
 def compose_triptych(panels):
     W, H = 2700, 1180
     canvas = Image.new("RGB", (W, H), (23, 18, 51))
@@ -199,8 +265,8 @@ def compose_triptych(panels):
         labels.append((name, f"{n} aa · mean pLDDT {mean_plddt(DATA / f'{acc}.pdb'):.1f} · {acc}"))
     pw = W // 3
     for i, p in enumerate(panels):
-        im = Image.open(p).convert("RGB")
-        im.thumbnail((pw - 40, 900))
+        im = autocrop(Image.open(p).convert("RGB"), (23, 18, 51))
+        im.thumbnail((pw - 30, 920))
         x = i * pw + (pw - im.width) // 2
         canvas.paste(im, (x, 70))
         draw.text((i * pw + pw // 2, 990), labels[i][0], font=font(54, True), fill="white", anchor="mm")
@@ -231,10 +297,10 @@ def compose_domains(panels):
     ]
     pw = W // 3
     for i, p in enumerate(panels):
-        im = Image.open(p).convert("RGB")
-        im.thumbnail((pw - 40, 880))
+        im = autocrop(Image.open(p).convert("RGB"), (255, 255, 255))
+        im.thumbnail((pw - 30, 900))
         x = i * pw + (pw - im.width) // 2
-        canvas.paste(im, (x, 40))
+        canvas.paste(im, (x, 30))
         draw.text((i * pw + pw // 2, 945), notes[i][0], font=font(52, True), fill=(23, 18, 51), anchor="mm")
         draw.text((i * pw + pw // 2, 1010), notes[i][1], font=font(29), fill=(90, 85, 112), anchor="mm")
     out = FIG / "domain_views.png"
