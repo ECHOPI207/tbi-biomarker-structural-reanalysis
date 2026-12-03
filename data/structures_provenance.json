@@ -1,0 +1,32 @@
+[
+  {
+    "protein": "GFAP",
+    "uniprot": "P14136",
+    "alphafold_model_version": 6,
+    "model_created_date": "2025-08-01T00:00:00Z",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P14136-F1-model_v6.pdb",
+    "n_ca_atoms": 432,
+    "mean_plddt": 79.99,
+    "retrieved_utc": "2026-12-03T18:10:28.346033+00:00"
+  },
+  {
+    "protein": "S100B",
+    "uniprot": "P04271",
+    "alphafold_model_version": 6,
+    "model_created_date": "2025-08-01T00:00:00Z",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P04271-F1-model_v6.pdb",
+    "n_ca_atoms": 92,
+    "mean_plddt": 91.41,
+    "retrieved_utc": "2026-12-03T18:10:29.606954+00:00"
+  },
+  {
+    "protein": "UCHL1",
+    "uniprot": "P09936",
+    "alphafold_model_version": 6,
+    "model_created_date": "2025-08-01T00:00:00Z",
+    "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P09936-F1-model_v6.pdb",
+    "n_ca_atoms": 223,
+    "mean_plddt": 93.6,
+    "retrieved_utc": "2026-12-03T18:10:31.683165+00:00"
+  }
+]

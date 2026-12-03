@@ -1,0 +1,448 @@
+protein,drive_path,predictor,refiner,stage,n_ca,tm_vs_afdb,rmsd_vs_afdb,median_tm_consensus
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Swiss/S100B-Swiss-refined_model1.pdb,swiss,,other,92,0.9078,1.313,0.9041
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Swiss/S100B-Swiss-refined_model2.pdb,swiss,,other,92,0.9075,1.314,0.9041
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Swiss/S100B-Swiss-refined_model3.pdb,swiss,,other,92,0.9067,1.318,0.9041
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Swiss/S100B-Swiss-refined_model4.pdb,swiss,,other,92,0.9059,1.322,0.9041
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Swiss/S100B-Swiss-refined_model5.pdb,swiss,,other,92,0.9053,1.326,0.9041
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Phyer2/S100B-Phyre2-refined_model5.pdb,phyre2,,other,92,0.7575,2.445,0.756
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Phyer2/S100B-Phyre2-refined_model4.pdb,phyre2,,other,92,0.756,2.452,0.756
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Phyer2/S100B-Phyre2-refined_model3.pdb,phyre2,,other,92,0.7545,2.462,0.756
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Phyer2/S100B-Phyre2-refined_model2.pdb,phyre2,,other,92,0.7523,2.473,0.756
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Phyer2/S100B-Phyre2-refined_model1.pdb,phyre2,,other,92,0.7489,2.489,0.756
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Robetta/S100B-Robetta-refined_model5.pdb,robetta,,other,92,0.9053,1.326,0.9066
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Robetta/S100B-Robetta-refined_model4.pdb,robetta,,other,92,0.9059,1.322,0.9043
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Robetta/S100B-Robetta-refined_model3.pdb,robetta,,other,92,0.9067,1.318,0.9043
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Robetta/S100B-Robetta-refined_model2.pdb,robetta,,other,92,0.9075,1.314,0.9043
+S100B,Biomarker for TBI/S100B/Refiner/3D Refiner/Robetta/S100B-Robetta-refined_model1.pdb,robetta,,other,92,0.9078,1.313,0.9043
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Robetta/ROBETTA refine.pdb,robetta,3d - refiner,4. 3D - Refiner,92,0.8957,1.461,0.9028
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Robetta/refine (9).pdb,robetta,3d - refiner,4. 3D - Refiner,92,0.8957,1.461,0.9043
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Swiss/SWISS refine.pdb,swiss,3d - refiner,4. 3D - Refiner,92,0.9562,1.077,0.9041
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Swiss/refine (6).pdb,swiss,3d - refiner,4. 3D - Refiner,92,0.9562,1.077,0.9041
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Phyer2/PHYER2refine.pdb,phyer2,3d - refiner,4. 3D - Refiner,92,0.7541,2.412,0.753
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Phyer2/refine (5).pdb,phyer2,3d - refiner,4. 3D - Refiner,92,0.7541,2.412,0.753
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Quark/QUARK refine.pdb,quark,3d - refiner,4. 3D - Refiner,223,0.3451,4.971,0.7516
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Quark/refine (15).pdb,quark,3d - refiner,4. 3D - Refiner,223,0.3451,4.971,0.7516
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/I-Tasser/Itasser refine.pdb,itasser,3d - refiner,4. 3D - Refiner,92,0.8589,1.916,0.756
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/I-Tasser/refine (16).pdb,i-tasser,3d - refiner,4. 3D - Refiner,92,0.8589,1.916,0.4861
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Lomets/Lomets refine.pdb,lomets,3d - refiner,4. 3D - Refiner,92,0.4327,4.409,0.4604
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Lomets/refine (10).pdb,lomets,3d - refiner,4. 3D - Refiner,92,0.4327,4.409,0.4604
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/AlphaFold/AlphaFoldrefine.pdb,alphafold,3d - refiner,4. 3D - Refiner,92,0.982,0.736,0.756
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/AlphaFold/refine (13).pdb,alphafold,3d - refiner,4. 3D - Refiner,92,0.982,0.736,0.756
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Orion/ORION refine.pdb,orion,3d - refiner,4. 3D - Refiner,88,0.9266,0.65,0.8712
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Orion/refine (11).pdb,orion,3d - refiner,4. 3D - Refiner,89,0.9325,0.855,0.8712
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Galaxy/Galaxy refine.pdb,,3d - refiner,4. 3D - Refiner,92,0.9623,0.91,0.756
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/MODrefiner/Galaxy/refine (8).pdb,,3d - refiner,4. 3D - Refiner,92,0.9623,0.91,0.756
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/3Drefiner/Phyer2/S100B-Phyre2-refined_model4 (1).pdb,phyre2,3drefiner,4. 3D - Refiner,92,0.756,2.452,0.756
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/3Drefiner/Phyer2/S100B-Phyre2-refined_model2 (1).pdb,phyre2,3drefiner,4. 3D - Refiner,92,0.7523,2.473,0.756
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/3Drefiner/Phyer2/S100B-Phyre2-refined_model5 (1).pdb,phyre2,3drefiner,4. 3D - Refiner,92,0.7575,2.445,0.756
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/3Drefiner/Phyer2/S100B-Phyre2-refined_model3 (1).pdb,phyre2,3drefiner,4. 3D - Refiner,92,0.7545,2.462,0.756
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/3Drefiner/Phyer2/S100B-Phyre2-refined_model1 (1).pdb,phyre2,3drefiner,4. 3D - Refiner,92,0.7489,2.489,0.756
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/3Drefiner/Robetta/S100B-Robetta-refined_model5 (1).pdb,robetta,3drefiner,4. 3D - Refiner,92,0.9053,1.326,0.9043
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/3Drefiner/Robetta/S100B-Robetta-refined_model4 (1).pdb,robetta,3drefiner,4. 3D - Refiner,92,0.9059,1.322,0.9043
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/3Drefiner/Robetta/S100B-Robetta-refined_model3 (1).pdb,robetta,3drefiner,4. 3D - Refiner,92,0.9067,1.318,0.9058
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/3Drefiner/Robetta/S100B-Robetta-refined_model2 (1).pdb,robetta,3drefiner,4. 3D - Refiner,92,0.9075,1.314,0.9043
+S100B,Biomarker for TBI/S100B/4. 3D - Refiner/3Drefiner/Robetta/S100B-Robetta-refined_model1 (1).pdb,robetta,3drefiner,4. 3D - Refiner,92,0.9078,1.313,0.9043
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/AlphaFold/S100B - ALPHAFOLD.pdb,alphafold,,3. 3D - Structure,92,0.9941,0.27,0.756
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/Quark/QA15055/model5.pdb,quark,,3. 3D - Structure,92,0.6555,3.04,0.7516
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/Quark/QA15055/model4.pdb,quark,,3. 3D - Structure,92,0.7244,2.744,0.7516
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/Quark/QA15055/model3.pdb,quark,,3. 3D - Structure,92,0.723,2.521,0.7516
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/Quark/QA15055/model2.pdb,quark,,3. 3D - Structure,92,0.6976,2.646,0.7516
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/Quark/QA15055/model1.pdb,quark,,3. 3D - Structure,92,0.6943,2.721,0.7516
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/4. Robetta/robetta_domain_models_134833.pdb,robetta,,3. 3D - Structure,460,0.9082,1.315,0.9043
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/4. Robetta/domain_model_134833_5.pdb,robetta,,3. 3D - Structure,92,0.9082,1.315,0.9026
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/ORION - RSCP-PDB/4pe0.pdb,orion,,3. 3D - Structure,181,0.9413,1.088,0.8712
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model1_6t58A1.pdb,i-tasser,,3. 3D - Structure,309,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/threading2.pdb,i-tasser,,3. 3D - Structure,90,0.94,1.096,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/threading4.pdb,i-tasser,,3. 3D - Structure,90,0.9008,1.25,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model1_4pcwA.pdb,i-tasser,,3. 3D - Structure,179,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/threading8.pdb,i-tasser,,3. 3D - Structure,92,0.7998,1.799,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/threading5.pdb,i-tasser,,3. 3D - Structure,90,0.9008,1.25,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/threading6.pdb,i-tasser,,3. 3D - Structure,92,0.6422,2.695,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/threading3.pdb,i-tasser,,3. 3D - Structure,74,0.6098,2.449,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model1_1qlsA.pdb,i-tasser,,3. 3D - Structure,187,0.8965,1.381,0.4727
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model1_1xk4L.pdb,i-tasser,,3. 3D - Structure,184,0.9008,1.252,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model1_1psrA.pdb,i-tasser,,3. 3D - Structure,192,0.8815,1.754,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/threading10.pdb,i-tasser,,3. 3D - Structure,92,0.3272,4.074,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/threading1.pdb,i-tasser,,3. 3D - Structure,92,0.6422,2.695,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model1_1a4pA.pdb,i-tasser,,3. 3D - Structure,184,0.904,1.449,0.4802
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model1_6zdyA.pdb,i-tasser,,3. 3D - Structure,200,0.9023,1.329,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model1_2y5iA.pdb,i-tasser,,3. 3D - Structure,189,0.911,1.23,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model1_1k96A.pdb,i-tasser,,3. 3D - Structure,181,0.894,1.176,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model1_1mr8A.pdb,i-tasser,,3. 3D - Structure,182,0.8882,1.695,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/threading9.pdb,i-tasser,,3. 3D - Structure,92,0.6422,2.695,0.6448
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/threading7.pdb,i-tasser,,3. 3D - Structure,90,0.9008,1.25,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/CH_complex3.pdb,i-tasser,,3. 3D - Structure,92,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/CH_complex1.pdb,i-tasser,,3. 3D - Structure,92,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/CH_complex4.pdb,i-tasser,,3. 3D - Structure,92,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model1.pdb,i-tasser,,3. 3D - Structure,92,0.8712,1.707,0.9026
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/CH_complex2.pdb,i-tasser,,3. 3D - Structure,92,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/CH_TM_4n5xA_BS03_CA.pdb,i-tasser,,3. 3D - Structure,92,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/CH_TM_1qx2A_BS02_CA.pdb,i-tasser,,3. 3D - Structure,92,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/CH_TM_3cr5X_BS02_PNT.pdb,i-tasser,,3. 3D - Structure,92,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/CH_TM_4pe0X_BS01_NQS.pdb,i-tasser,,3. 3D - Structure,92,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model2.pdb,i-tasser,,3. 3D - Structure,92,0.7592,2.399,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/CH_complex5.pdb,i-tasser,,3. 3D - Structure,92,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/model3.pdb,i-tasser,,3. 3D - Structure,92,0.7633,2.652,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/5. I-Tasser/S659271_results/CH_TM_3iqqA_BS01_III.pdb,i-tasser,,3. 3D - Structure,92,0.8712,1.707,0.4861
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/3. GalaxyWEB/galaxymodel_1.pdb,galaxyweb,,3. 3D - Structure,92,0.9256,1.091,0.756
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/3. GalaxyWEB/model_5.pdb,galaxyweb,,3. 3D - Structure,92,0.9189,1.324,0.756
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/3. GalaxyWEB/model_4.pdb,galaxyweb,,3. 3D - Structure,92,0.9314,1.15,0.756
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/3. GalaxyWEB/model_2.pdb,galaxyweb,,3. 3D - Structure,92,0.9296,1.056,0.756
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/3. GalaxyWEB/model_3.pdb,galaxyweb,,3. 3D - Structure,92,0.9269,1.211,0.756
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/1. Phyre 2/final.casp (2).pdb,,,3. 3D - Structure,92,0.7446,2.506,0.756
+S100B,Biomarker for TBI/S100B/3. 3D - Structure/2. Swiss-Models/01-structure assessment.pdb,swiss,,3. 3D - Structure,183,0.963,0.592,0.9041
+UCHL1,Biomarker for TBI/UCHL-1/Best template - 2et1.pdb,,,other,201,0.2057,5.957,0.2443
+UCHL1,Biomarker for TBI/UCHL-1/3. 3D - Structure/4. GalaxyWEB/model_5.pdb,galaxyweb,,3. 3D - Structure,223,0.8715,2.417,0.8727
+UCHL1,Biomarker for TBI/UCHL-1/3. 3D - Structure/4. GalaxyWEB/model_4.pdb,galaxyweb,,3. 3D - Structure,223,0.8701,2.443,0.8723
+UCHL1,Biomarker for TBI/UCHL-1/3. 3D - Structure/4. GalaxyWEB/model_3.pdb,galaxyweb,,3. 3D - Structure,223,0.8712,2.424,0.8722
+UCHL1,Biomarker for TBI/UCHL-1/3. 3D - Structure/4. GalaxyWEB/model_2.pdb,galaxyweb,,3. 3D - Structure,223,0.8686,2.484,0.8703
+UCHL1,Biomarker for TBI/UCHL-1/3. 3D - Structure/4. GalaxyWEB/Galaxy model_1.pdb,galaxyweb,,3. 3D - Structure,223,0.8725,2.401,0.8742
+UCHL1,Biomarker for TBI/UCHL-1/3. 3D - Structure/3. Swiss Model/01 (1).pdb,swiss,,3. 3D - Structure,226,0.9614,1.244,0.8637
+UCHL1,Biomarker for TBI/UCHL-1/3. 3D - Structure/5. Robetta/domain_model_134836_1 (1).pdb,robetta,,3. 3D - Structure,223,0.9568,1.41,0.8602
+UCHL1,Biomarker for TBI/UCHL-1/3. 3D - Structure/6. Orion/3ifw.pdb,orion,,3. 3D - Structure,298,0.9752,1.001,0.6581
+UCHL1,Biomarker for TBI/UCHL-1/3. 3D - Structure/1. AlphaFold/UCHL - AlphaFold.pdb,alphafold,,3. 3D - Structure,223,0.9999,0.048,0.872
+UCHL1,Biomarker for TBI/UCHL-1/3. 3D - Structure/2. Phyre2/final.casp (4).pdb,phyre2,,3. 3D - Structure,223,0.9662,1.188,0.8726
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/Robetta/Robetta.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3229,2.856,0.3124
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/Robetta/Robetta - refine.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3229,2.856,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/Orion/Orion - refine.pdb,orion,3d - refiner,4. 3D - Refiner,428,0.2194,6.098,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/Orion/Orion - refine (1).pdb,orion,3d - refiner,4. 3D - Refiner,428,0.2194,6.098,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/AlphaFold/AlphaFoldrefine.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5103,4.119,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/AlphaFold/AlphaFoldrefine (14).pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5103,4.119,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/Lomets/Lomets - refine.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.3254,3.87,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/Lomets/Lomets - refine (12).pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.3254,3.87,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/Phyer2/Phyer2 - refine.pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.1994,1.896,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/Phyer2/Phyer2 - refine (3).pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.1994,1.896,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/swiss model/Swiss - refine.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2877,2.503,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/ITASS/Itasser-refine.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3201,5.605,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/ITASS/Itasser-refine (22).pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3201,5.605,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/GalaxyWeb/Galaxyrefine.pdb,galaxyweb,3d - refiner,4. 3D - Refiner,432,0.25,5.14,0.2259
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/MOD Refiner/GalaxyWeb/Galaxyrefine (2).pdb,galaxyweb,3d - refiner,4. 3D - Refiner,432,0.25,5.14,0.2259
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/6. AlphaFold/GFAP-AlphaFold-16414818993799/Initial_Structure/Initial_16414818993799.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5653,4.506,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/6. AlphaFold/GFAP-AlphaFold-16414818993799/Refined_Structure/Refined_model4_16414818993799.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5658,4.541,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/6. AlphaFold/GFAP-AlphaFold-16414818993799/Refined_Structure/Refined_model5_16414818993799.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5658,4.541,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/6. AlphaFold/GFAP-AlphaFold-16414818993799/Refined_Structure/Refined_model3_16414818993799.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5658,4.541,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/6. AlphaFold/GFAP-AlphaFold-16414818993799/Refined_Structure/3DRefined_model1_16414818993799.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5658,4.542,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/6. AlphaFold/GFAP-AlphaFold-16414818993799/Refined_Structure/Refined_model2_16414818993799.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5658,4.542,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/1. Itasser/GFAP-ITASS-16386143704089/Refined_Structure/Refined_model3_16386143704089.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3191,5.382,0.3376
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/1. Itasser/GFAP-ITASS-16386143704089/Refined_Structure/Refined_model4_16386143704089.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3189,5.316,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/1. Itasser/GFAP-ITASS-16386143704089/Refined_Structure/Refined_model1_16386143704089.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3187,5.45,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/1. Itasser/GFAP-ITASS-16386143704089/Refined_Structure/Refined_model5_16386143704089.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3181,5.184,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/1. Itasser/GFAP-ITASS-16386143704089/Refined_Structure/Refined_model2_16386143704089.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3187,5.313,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/1. Itasser/GFAP-ITASS-16386143704089/Initial_Structure/Initial_16386143704089.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3197,5.453,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/5. Swiss - Model/GFAP-Swiss-refined_model5 (1).pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2792,2.95,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/5. Swiss - Model/GFAP-Swiss-refined_model4 (1).pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2791,2.954,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/5. Swiss - Model/GFAP-Swiss-refined_model3 (1).pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.279,2.958,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/5. Swiss - Model/GFAP-Swiss-refined_model2 (1).pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2789,2.96,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/5. Swiss - Model/GFAP-Swiss-refined_model1 (1).pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2788,2.964,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/5. Swiss - Model/GFAP-Swiss-16355171287508/Refined_Structure/Refined_model4_16355171287508.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2791,2.954,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/5. Swiss - Model/GFAP-Swiss-16355171287508/Refined_Structure/Refined_model2_16355171287508.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2789,2.96,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/5. Swiss - Model/GFAP-Swiss-16355171287508/Refined_Structure/Refined_model5_16355171287508.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2792,2.95,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/5. Swiss - Model/GFAP-Swiss-16355171287508/Refined_Structure/Refined_model3_16355171287508.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.279,2.958,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/5. Swiss - Model/GFAP-Swiss-16355171287508/Refined_Structure/Refined_model1_16355171287508.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2788,2.964,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/5. Swiss - Model/GFAP-Swiss-16355171287508/Initial_Structure/Initial_16355171287508.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2791,2.87,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/3. Robetta/GFAP-Robetta-refined_model5 (2).pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3171,2.324,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/3. Robetta/GFAP-Robetta-refined_model4 (1).pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3156,2.825,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/3. Robetta/GFAP-Robetta-refined_model3 (1).pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3155,2.824,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/3. Robetta/GFAP-Robetta-refined_model2 (1).pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3169,2.325,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/3. Robetta/GFAP-Robetta-refined_model1 (1).pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.317,2.32,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/3. Robetta/GFAP-Robetta-16355172359312/Initial_Structure/Initial_16355172359312.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3169,2.318,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/3. Robetta/GFAP-Robetta-16355172359312/Refined_Structure/Refined_model2_16355172359312.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3169,2.325,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/3. Robetta/GFAP-Robetta-16355172359312/Refined_Structure/Refined_model1_16355172359312.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.317,2.32,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/3. Robetta/GFAP-Robetta-16355172359312/Refined_Structure/Refined_model5_16355172359312.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3171,2.324,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/3. Robetta/GFAP-Robetta-16355172359312/Refined_Structure/Refined_model3_16355172359312.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3155,2.824,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/3. Robetta/GFAP-Robetta-16355172359312/Refined_Structure/Refined_model4_16355172359312.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3156,2.825,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/4. Phyer2/GFAP-Phyre2-refined_model5 (1).pdb,phyre2,3d - refiner,4. 3D - Refiner,91,0.1952,2.28,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/4. Phyer2/GFAP-Phyre2-refined_model4 (1).pdb,phyre2,3d - refiner,4. 3D - Refiner,91,0.1951,2.285,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/4. Phyer2/GFAP-Phyre2-refined_model3 (1).pdb,phyre2,3d - refiner,4. 3D - Refiner,91,0.1933,2.113,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/4. Phyer2/GFAP-Phyre2-refined_model2 (1).pdb,phyre2,3d - refiner,4. 3D - Refiner,91,0.1932,2.117,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/4. Phyer2/GFAP-Phyre2-refined_model1 (1).pdb,phyre2,3d - refiner,4. 3D - Refiner,91,0.1949,2.3,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/4. Phyer2/GFAP-Phyre2-16355170137198/Refined_Structure/Refined_model5_16355170137198.pdb,phyre2,3d - refiner,4. 3D - Refiner,91,0.1952,2.28,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/4. Phyer2/GFAP-Phyre2-16355170137198/Refined_Structure/Refined_model4_16355170137198.pdb,phyre2,3d - refiner,4. 3D - Refiner,91,0.1951,2.285,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/4. Phyer2/GFAP-Phyre2-16355170137198/Refined_Structure/Refined_model3_16355170137198.pdb,phyre2,3d - refiner,4. 3D - Refiner,91,0.1933,2.113,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/4. Phyer2/GFAP-Phyre2-16355170137198/Refined_Structure/Refined_model1_16355170137198.pdb,phyre2,3d - refiner,4. 3D - Refiner,91,0.1949,2.3,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/4. Phyer2/GFAP-Phyre2-16355170137198/Refined_Structure/Refined_model2_16355170137198.pdb,phyre2,3d - refiner,4. 3D - Refiner,91,0.1932,2.117,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/4. Phyer2/GFAP-Phyre2-16355170137198/Initial_Structure/Initial_16355170137198.pdb,phyre2,3d - refiner,4. 3D - Refiner,91,0.1947,2.318,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/2. Lomets/GFAP-Lomets-16385224052954/Initial_Structure/Initial_16385224052954.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.328,5.34,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/2. Lomets/GFAP-Lomets-16385224052954/Refined_Structure/Lomets Refined_model1_16385224052954.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.3272,5.355,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/2. Lomets/GFAP-Lomets-16385224052954/Refined_Structure/Refined_model5_16385224052954.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.327,5.365,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/2. Lomets/GFAP-Lomets-16385224052954/Refined_Structure/Refined_model3_16385224052954.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.3275,5.352,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/2. Lomets/GFAP-Lomets-16385224052954/Refined_Structure/Refined_model2_16385224052954.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.3273,5.353,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/3D - Refiner/2. Lomets/GFAP-Lomets-16385224052954/Refined_Structure/Refined_model4_16385224052954.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.3269,5.365,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/models/GFAPITASS_refined_2.pdb,,3d - refiner,4. 3D - Refiner,92,0.0664,3.961,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/models/GFAPITASS_refined_1.pdb,,3d - refiner,4. 3D - Refiner,92,0.0876,4.347,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/models/GFAPITASS_refined_4.pdb,,3d - refiner,4. 3D - Refiner,92,0.0714,3.611,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/models/start.pdb,,3d - refiner,4. 3D - Refiner,92,0.0737,3.201,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/models/GFAPITASS_refined_3.pdb,,3d - refiner,4. 3D - Refiner,92,0.0792,4.19,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/models/GFAPITASS_refined_5.pdb,,3d - refiner,4. 3D - Refiner,92,0.0709,3.367,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/models/GFAP-Alpha_refined_5.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.548,5.048,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/models/GFAP-Alpha_refined_2.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5491,4.851,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/models/start.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5653,4.506,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/models/GFAP-Alpha_refined_3.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5576,4.728,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/models/GFAP-Alpha_refined_1.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5278,5.143,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/models/GFAP-Alpha_refined_4.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5531,4.875,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/models/GFAP-SWISS_refined_5.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2741,2.558,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/models/GFAP-SWISS_refined_4.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2781,2.869,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/models/GFAP-SWISS_refined_2.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2787,2.962,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/models/GFAP-SWISS_refined_3.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2744,2.555,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/models/GFAP-SWISS_refined_1.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2739,2.564,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/models/start.pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2791,2.87,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/models/GFAP-PHYER_refined_3.pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.1953,2.126,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/models/GFAP-PHYER_refined_4.pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.2019,1.618,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/models/GFAP-PHYER_refined_2.pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.1956,2.264,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/models/start.pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.1947,2.318,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/models/GFAP-PHYER_refined_1.pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.2038,1.377,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/models/GFAP-PHYER_refined_5.pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.2013,1.673,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/models/GFAP-robet_refined_2.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3342,2.487,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/models/GFAP-robet_refined_5.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3328,2.739,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/models/GFAP-robet_refined_4.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3325,2.885,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/models/GFAP-robet_refined_1.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3337,2.484,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/models/start.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3169,2.318,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/models/GFAP-robet_refined_3.pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3338,2.526,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/models/GFAPLOMETS_refined_2.pdb,lomets,3d - refiner,4. 3D - Refiner,431,0.3211,5.766,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/models/GFAPLOMETS_refined_1.pdb,lomets,3d - refiner,4. 3D - Refiner,431,0.3249,5.535,0.3495
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/models/start.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.328,5.34,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/models/GFAPLOMETS_refined_3.pdb,lomets,3d - refiner,4. 3D - Refiner,431,0.3249,5.535,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/models/GFAPLOMETS_refined_4.pdb,lomets,3d - refiner,4. 3D - Refiner,431,0.3256,5.498,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/models/GFAPLOMETS_refined_5.pdb,lomets,3d - refiner,4. 3D - Refiner,431,0.3189,5.564,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/SWISS-MODEL/model_5 (4).pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2823,2.747,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/SWISS-MODEL/model_4 (4).pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.281,2.789,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/SWISS-MODEL/model_3 (4).pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2794,2.844,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/SWISS-MODEL/model_2 (4).pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2794,2.879,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/SWISS-MODEL/model_1 (5).pdb,swiss,3d - refiner,4. 3D - Refiner,154,0.2807,2.86,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Lomets/GFAP_Lomets.refine/model/Lometsmodel_1.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.3275,5.394,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Lomets/GFAP_Lomets.refine/model/model_2.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.3271,5.453,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Lomets/GFAP_Lomets.refine/model/model_3.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.3279,5.499,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Lomets/GFAP_Lomets.refine/model/model_4.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.3251,5.469,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Lomets/GFAP_Lomets.refine/model/model_5.pdb,lomets,3d - refiner,4. 3D - Refiner,432,0.3346,5.234,0.3485
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/AlphaFold/GFAP_AlphaFold.refine/model/model_4.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5661,4.534,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/AlphaFold/GFAP_AlphaFold.refine/model/model_2.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5612,4.638,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/AlphaFold/GFAP_AlphaFold.refine/model/model_5.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.5655,4.555,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/AlphaFold/GFAP_AlphaFold.refine/model/model_3.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.564,4.607,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/AlphaFold/GFAP_AlphaFold.refine/model/AlphaFold model_1.pdb,alphafold,3d - refiner,4. 3D - Refiner,432,0.565,4.554,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Itasser/GFAPITASS.refine/model/model_5.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3144,5.639,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Itasser/GFAPITASS.refine/model/model_4.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3144,5.302,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Itasser/GFAPITASS.refine/model/model_3.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3139,5.336,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Itasser/GFAPITASS.refine/model/model_2.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3135,5.639,0.3457
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Itasser/GFAPITASS.refine/model/Itassermodel_1.pdb,itasser,3d - refiner,4. 3D - Refiner,432,0.3142,5.753,0.3407
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Robetta/model_1 (6).pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3165,2.776,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Robetta/model_3 (5).pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3179,2.299,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Robetta/model_2 (5).pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3173,2.305,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Robetta/model_4 (5).pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.316,2.798,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/Robetta/model_5 (5).pdb,robetta,3d - refiner,4. 3D - Refiner,432,0.3157,2.813,0.3115
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/PHYER2/model_5 (3).pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.1953,2.175,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/PHYER2/model_4 (3).pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.1946,2.001,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/PHYER2/model_3 (3).pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.1951,2.118,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/PHYER2/model_2 (3).pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.1959,2.228,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/PHYER2/model_1 (4).pdb,phyer2,3d - refiner,4. 3D - Refiner,91,0.1965,2.15,0.312
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/GalaxyWeb/model_5 (6).pdb,galaxyweb,3d - refiner,4. 3D - Refiner,432,0.2699,5.478,0.2259
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/GalaxyWeb/model_4 (6).pdb,galaxyweb,3d - refiner,4. 3D - Refiner,432,0.2682,5.584,0.2259
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/GalaxyWeb/model_3 (6).pdb,galaxyweb,3d - refiner,4. 3D - Refiner,432,0.2353,4.514,0.2259
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/GalaxyWeb/model_2 (6).pdb,galaxyweb,3d - refiner,4. 3D - Refiner,432,0.2345,4.353,0.2259
+GFAP,Biomarker for TBI/GFAP/4. 3D - Refiner/Galaxy Refiner/GalaxyWeb/model_1 (7).pdb,galaxyweb,3d - refiner,4. 3D - Refiner,432,0.2358,4.502,0.2259
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/Best template.pdb,,,3. 3D - Structure,878,0.4078,5.055,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/4. Orion - RCSP-PDB/ORION - 3D Structur.pdb,orion,,3. 3D - Structure,1260,0.2802,6.394,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/4. Orion - RCSP-PDB/ORION - 3D Structure.pdb,orion,,3. 3D - Structure,1260,0.2802,6.394,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/4. Orion - RCSP-PDB/1ek9.pdb,orion,,3. 3D - Structure,1269,0.2922,6.726,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model1_6x2qA.pdb,i-tasser,,3. 3D - Structure,302,0.109,5.317,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model1_7w82A5.pdb,i-tasser,,3. 3D - Structure,407,0.1175,7.417,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/threading10.pdb,i-tasser,,3. 3D - Structure,26,0.0313,2.645,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model1_2z0fB2.pdb,i-tasser,,3. 3D - Structure,267,0.0833,6.126,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model1_6m17A.pdb,i-tasser,,3. 3D - Structure,665,0.1951,6.923,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/threading8.pdb,i-tasser,,3. 3D - Structure,51,0.052,3.692,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/threading7.pdb,i-tasser,,3. 3D - Structure,58,0.0514,3.133,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/threading6.pdb,i-tasser,,3. 3D - Structure,47,0.0424,2.546,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/threading9.pdb,i-tasser,,3. 3D - Structure,23,0.0441,2.496,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/threading3.pdb,i-tasser,,3. 3D - Structure,58,0.0491,3.891,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model1_3pdkA3.pdb,i-tasser,,3. 3D - Structure,262,0.094,6.453,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model1_7c6cA.pdb,i-tasser,,3. 3D - Structure,301,0.1185,6.494,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model1_2y9yB1.pdb,i-tasser,,3. 3D - Structure,303,0.1234,6.418,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model1_4p53A.pdb,i-tasser,,3. 3D - Structure,420,0.1147,7.075,0.1456
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/threading2.pdb,i-tasser,,3. 3D - Structure,37,0.0464,3.405,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model1_6v3zA.pdb,i-tasser,,3. 3D - Structure,238,0.1177,4.841,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/threading4.pdb,i-tasser,,3. 3D - Structure,60,0.0545,2.094,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/threading1.pdb,i-tasser,,3. 3D - Structure,51,0.0606,2.764,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model1_7ainB.pdb,i-tasser,,3. 3D - Structure,962,0.2129,7.163,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/CH_FN_1DCPA00.pdb,i-tasser,,3. 3D - Structure,60,0.0418,2.796,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/CH_TM_1c67A_BS01_KR.pdb,i-tasser,,3. 3D - Structure,60,0.0418,2.796,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/CH_complex5.pdb,i-tasser,,3. 3D - Structure,60,0.0418,2.796,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/CH_FN_3HXAC00.pdb,i-tasser,,3. 3D - Structure,60,0.0418,2.796,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/CH_CF_3wmgA_BS03_DMU.pdb,i-tasser,,3. 3D - Structure,60,0.0418,2.796,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/CH_complex1.pdb,i-tasser,,3. 3D - Structure,60,0.0418,2.796,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/CH_complex3.pdb,i-tasser,,3. 3D - Structure,60,0.0418,2.796,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/CH_complex2.pdb,i-tasser,,3. 3D - Structure,60,0.0418,2.796,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model4.pdb,i-tasser,,3. 3D - Structure,60,0.0391,3.089,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model5.pdb,i-tasser,,3. 3D - Structure,60,0.0414,3.634,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model1.pdb,i-tasser,,3. 3D - Structure,60,0.0418,2.796,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model3.pdb,i-tasser,,3. 3D - Structure,60,0.0536,3.711,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 1/S732570_results/S732570_results/model2.pdb,i-tasser,,3. 3D - Structure,60,0.0464,4.238,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/threading5.pdb,i-tasser,,3. 3D - Structure,297,0.2857,4.657,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/threading1.pdb,i-tasser,,3. 3D - Structure,204,0.209,4.397,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/threading2.pdb,i-tasser,,3. 3D - Structure,308,0.2604,4.214,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/threading10.pdb,i-tasser,,3. 3D - Structure,103,0.1991,3.179,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model1_1ciiA.pdb,i-tasser,,3. 3D - Structure,911,0.4068,4.837,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model1_7ogtA.pdb,i-tasser,,3. 3D - Structure,997,0.4252,5.593,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/threading8.pdb,i-tasser,,3. 3D - Structure,291,0.2677,5.329,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model1_5nnvA.pdb,i-tasser,,3. 3D - Structure,539,0.3102,7.355,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/threading4.pdb,i-tasser,,3. 3D - Structure,245,0.1108,6.359,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model1_6gy6B.pdb,i-tasser,,3. 3D - Structure,647,0.3078,6.958,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model1_6yvuB.pdb,i-tasser,,3. 3D - Structure,1500,0.3421,7.189,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model1_7ogtB1.pdb,i-tasser,,3. 3D - Structure,610,0.3128,7.306,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/threading3.pdb,i-tasser,,3. 3D - Structure,192,0.281,4.528,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model1_5xg2A.pdb,i-tasser,,3. 3D - Structure,546,0.311,7.34,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/threading6.pdb,i-tasser,,3. 3D - Structure,107,0.2366,1.687,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model1_2ch7A.pdb,i-tasser,,3. 3D - Structure,618,0.3178,6.086,0.2555
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/threading7.pdb,i-tasser,,3. 3D - Structure,205,0.276,3.664,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/threading9.pdb,i-tasser,,3. 3D - Structure,110,0.2419,1.775,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model1_6z9lA.pdb,i-tasser,,3. 3D - Structure,1053,0.344,4.775,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/CH_complex1.pdb,i-tasser,,3. 3D - Structure,309,0.3067,6.785,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model3.pdb,i-tasser,,3. 3D - Structure,309,0.1923,6.453,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/CH_CF_2w6dA_BS09_CPL.pdb,i-tasser,,3. 3D - Structure,309,0.3067,6.785,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model5.pdb,i-tasser,,3. 3D - Structure,309,0.1894,6.144,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/CH_TM_3c9iA_BS01_CA.pdb,i-tasser,,3. 3D - Structure,309,0.3067,6.785,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model1.pdb,i-tasser,,3. 3D - Structure,309,0.3067,6.785,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/CH_CF_2w6dB_BS07_CPL.pdb,i-tasser,,3. 3D - Structure,309,0.3067,6.785,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model2.pdb,i-tasser,,3. 3D - Structure,309,0.3296,5.878,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/CH_TM_3mq7E_BS01_CA.pdb,i-tasser,,3. 3D - Structure,309,0.3067,6.785,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/model4.pdb,i-tasser,,3. 3D - Structure,309,0.2489,5.399,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/CH_TM_3c9iB_BS01_XE.pdb,i-tasser,,3. 3D - Structure,309,0.3067,6.785,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/Domains/Domain 2/S732678_results/S732678_results/CH_complex2.pdb,i-tasser,,3. 3D - Structure,309,0.3067,6.785,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/threading1.pdb,i-tasser,,3. 3D - Structure,206,0.2204,4.257,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model1_7ogtA.pdb,i-tasser,,3. 3D - Structure,1120,0.4401,5.731,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/threading4.pdb,i-tasser,,3. 3D - Structure,110,0.2419,1.775,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/threading5.pdb,i-tasser,,3. 3D - Structure,208,0.2771,3.642,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model1_2ch7A.pdb,i-tasser,,3. 3D - Structure,741,0.3196,5.922,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model1_6yvuB.pdb,i-tasser,,3. 3D - Structure,1623,0.321,5.376,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model1_6gy6B.pdb,i-tasser,,3. 3D - Structure,770,0.3173,5.464,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model1_7ogtB1.pdb,i-tasser,,3. 3D - Structure,733,0.3173,5.464,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/threading10.pdb,i-tasser,,3. 3D - Structure,340,0.2499,5.592,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model1_6z9lA.pdb,i-tasser,,3. 3D - Structure,1176,0.3503,4.583,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model1_6ek7A.pdb,i-tasser,,3. 3D - Structure,796,0.3217,5.61,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/threading6.pdb,i-tasser,,3. 3D - Structure,108,0.2384,1.722,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/threading2.pdb,i-tasser,,3. 3D - Structure,110,0.2419,1.775,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/threading8.pdb,i-tasser,,3. 3D - Structure,340,0.2323,4.916,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/threading9.pdb,i-tasser,,3. 3D - Structure,110,0.2419,1.775,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model1_5xg2A.pdb,i-tasser,,3. 3D - Structure,669,0.3185,5.23,0.228
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/threading3.pdb,i-tasser,,3. 3D - Structure,298,0.2851,4.58,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/threading7.pdb,i-tasser,,3. 3D - Structure,423,0.2176,6.381,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/CH_complex2.pdb,i-tasser,,3. 3D - Structure,432,0.3197,5.453,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/CH_TM_3ak1D_BS01_EDO.pdb,i-tasser,,3. 3D - Structure,432,0.3197,5.453,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/CH_complex3.pdb,i-tasser,,3. 3D - Structure,432,0.3197,5.453,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/CH_TM_3mq7E_BS01_CA.pdb,i-tasser,,3. 3D - Structure,432,0.3197,5.453,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model3.pdb,i-tasser,,3. 3D - Structure,432,0.2777,4.252,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/CH_TM_4gy3B_BS06_URE.pdb,i-tasser,,3. 3D - Structure,432,0.3197,5.453,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/CH_complex1.pdb,i-tasser,,3. 3D - Structure,432,0.3197,5.453,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model2.pdb,i-tasser,,3. 3D - Structure,432,0.2608,5.679,0.2794
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model5.pdb,i-tasser,,3. 3D - Structure,432,0.281,5.106,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model4.pdb,i-tasser,,3. 3D - Structure,432,0.3094,5.872,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/6. I-Tasser/S659275_results/model1.pdb,i-tasser,,3. 3D - Structure,432,0.3197,5.453,0.2418
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/5. GalaxyWEB/model_5 (2).pdb,galaxyweb,,3. 3D - Structure,432,0.2235,4.226,0.2259
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/5. GalaxyWEB/model_3 (2).pdb,galaxyweb,,3. 3D - Structure,432,0.2305,6.702,0.2259
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/5. GalaxyWEB/model_4 (2).pdb,galaxyweb,,3. 3D - Structure,432,0.2749,5.523,0.2259
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/5. GalaxyWEB/model_2 (2).pdb,galaxyweb,,3. 3D - Structure,432,0.2774,5.901,0.2259
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/5. GalaxyWEB/GALAXY.pdb,galaxyweb,,3. 3D - Structure,432,0.2356,4.503,0.2259
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/5. GalaxyWEB/Domains/Domain 1/model_5 (1).pdb,galaxyweb,,3. 3D - Structure,60,0.0536,2.312,0.2259
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/5. GalaxyWEB/Domains/Domain 1/model_4 (1).pdb,galaxyweb,,3. 3D - Structure,60,0.0536,2.325,0.2259
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/5. GalaxyWEB/Domains/Domain 1/model_3 (1).pdb,galaxyweb,,3. 3D - Structure,60,0.0463,2.975,0.2259
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/5. GalaxyWEB/Domains/Domain 1/model_2 (1).pdb,galaxyweb,,3. 3D - Structure,60,0.0508,3.347,0.2259
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/5. GalaxyWEB/Domains/Domain 1/model_1 (1).pdb,galaxyweb,,3. 3D - Structure,60,0.0535,2.38,0.2259
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/3. Robetta/full_model_138563_1.pdb,robetta,,3. 3D - Structure,432,0.3169,2.318,0.3109
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/3. Robetta/robetta_models_138563.pdb,robetta,,3. 3D - Structure,2160,0.3382,4.37,0.3115
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model1_9.pdb,lomets,,3. 3D - Structure,717,0.3349,5.399,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model1_8.pdb,lomets,,3. 3D - Structure,1426,0.3276,5.186,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model1_10.pdb,lomets,,3. 3D - Structure,842,0.3459,5.417,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model1_6.pdb,lomets,,3. 3D - Structure,1295,0.3346,5.123,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model1_7.pdb,lomets,,3. 3D - Structure,632,0.3546,4.79,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model1_5.pdb,lomets,,3. 3D - Structure,1176,0.348,5.985,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model1_4.pdb,lomets,,3. 3D - Structure,1623,0.3383,5.755,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model1_1.pdb,lomets,,3. 3D - Structure,1509,0.3298,5.333,0.161
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model1_2.pdb,lomets,,3. 3D - Structure,716,0.3368,5.225,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model1_3.pdb,lomets,,3. 3D - Structure,716,0.3308,5.512,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model5.pdb,lomets,,3. 3D - Structure,432,0.3644,3.068,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model4.pdb,lomets,,3. 3D - Structure,432,0.3308,2.715,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model3.pdb,lomets,,3. 3D - Structure,432,0.3254,3.479,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model2.pdb,lomets,,3. 3D - Structure,432,0.3506,2.912,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/7. Lomets/LM266457545_results/model1.pdb,lomets,,3. 3D - Structure,432,0.328,5.34,0.3485
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/AlphaFold/AF-P14136-F1-model_v2.pdb,alphafold,,3. 3D - Structure,432,0.5653,4.506,0.3407
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/final.casp (5).pdb,phyer2,,3. 3D - Structure,91,0.1947,2.318,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c6e2jB_.20.pdb,phyer2,,3. 3D - Structure,99,0.2146,2.017,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c6a9pD_.19.pdb,phyer2,,3. 3D - Structure,103,0.2277,1.659,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c6yvuB_.18.pdb,phyer2,,3. 3D - Structure,353,0.3006,3.723,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c5xg2A_.17.pdb,phyer2,,3. 3D - Structure,235,0.253,2.716,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c6h2xA_.16.pdb,phyer2,,3. 3D - Structure,345,0.2473,5.827,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c7nsuD_.15.pdb,phyer2,,3. 3D - Structure,152,0.1552,2.797,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c6tpiA_.14.pdb,phyer2,,3. 3D - Structure,230,0.2073,4.515,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c3movB_.13.pdb,phyer2,,3. 3D - Structure,71,0.1616,1.054,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c6aboB_.12.pdb,phyer2,,3. 3D - Structure,74,0.1662,1.352,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c3tnuB_.11.pdb,phyer2,,3. 3D - Structure,94,0.2002,2.436,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c1c1gA_.10.pdb,phyer2,,3. 3D - Structure,289,0.3149,3.902,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c1x8yA_.9.pdb,phyer2,,3. 3D - Structure,74,0.1662,1.411,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c6yjdA_.8.pdb,phyer2,,3. 3D - Structure,100,0.1902,2.562,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c1gk4A_.7.pdb,phyer2,,3. 3D - Structure,78,0.1764,1.168,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c4zryA_.6.pdb,phyer2,,3. 3D - Structure,110,0.2419,1.775,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c3tnuA_.5.pdb,phyer2,,3. 3D - Structure,90,0.2061,0.787,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c6xe9A_.4.pdb,phyer2,,3. 3D - Structure,366,0.2357,4.772,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c6jlbC_.3.pdb,phyer2,,3. 3D - Structure,247,0.2982,3.936,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c1ciiA_.2.pdb,phyer2,,3. 3D - Structure,422,0.2839,6.923,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/c3s4rB_.1.pdb,phyer2,,3. 3D - Structure,91,0.1947,2.318,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/ovop.pdb,phyer2,,3. 3D - Structure,91,0.1947,2.318,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c3na7A_.20.pdb,phyer2,,3. 3D - Structure,185,0.1799,2.741,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c6nr7A_.19.pdb,phyer2,,3. 3D - Structure,281,0.1552,4.738,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c7jh5B_.18.pdb,phyer2,,3. 3D - Structure,259,0.2044,3.267,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c5gasN_.17.pdb,phyer2,,3. 3D - Structure,229,0.1404,5.762,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c1ciiA_.16.pdb,phyer2,,3. 3D - Structure,303,0.2621,4.883,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c7cbcA_.15.pdb,phyer2,,3. 3D - Structure,262,0.2091,3.4,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c5xg2A_.14.pdb,phyer2,,3. 3D - Structure,236,0.2537,2.893,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c4zryA_.13.pdb,phyer2,,3. 3D - Structure,110,0.2419,1.775,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c3tnuB_.12.pdb,phyer2,,3. 3D - Structure,94,0.2002,2.436,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c6h2xA_.11.pdb,phyer2,,3. 3D - Structure,290,0.2206,5.735,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c3kltB_.10.pdb,phyer2,,3. 3D - Structure,71,0.159,1.403,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c7zr1D_.9.pdb,phyer2,,3. 3D - Structure,304,0.2675,5.461,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c6jlbC_.8.pdb,phyer2,,3. 3D - Structure,244,0.2925,4.035,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c7nyyA_.7.pdb,phyer2,,3. 3D - Structure,303,0.2725,5.304,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c5j1iA_.6.pdb,phyer2,,3. 3D - Structure,293,0.2103,5.345,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c3s4rB_.5.pdb,phyer2,,3. 3D - Structure,87,0.1904,1.898,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c3swkB_.4.pdb,phyer2,,3. 3D - Structure,84,0.1796,1.716,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c1gk4A_.3.pdb,phyer2,,3. 3D - Structure,78,0.1764,1.168,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c3ol1A_.2.pdb,phyer2,,3. 3D - Structure,102,0.2161,2.388,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/c6a9pD_.1.pdb,phyer2,,3. 3D - Structure,102,0.2258,1.63,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c4grdA_.20.pdb,phyer2,,3. 3D - Structure,25,0.0227,1.058,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c7da2E_.17.pdb,phyer2,,3. 3D - Structure,22,0.0391,3.036,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c4e06I_.15.pdb,phyer2,,3. 3D - Structure,22,0.0276,2.443,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c4e05I_.16.pdb,phyer2,,3. 3D - Structure,22,0.0355,2.564,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/d2arha1.14.pdb,phyer2,,3. 3D - Structure,29,0.0356,3.393,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/d1u11a_.13.pdb,phyer2,,3. 3D - Structure,26,0.025,1.005,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c2fw9A_.12.pdb,phyer2,,3. 3D - Structure,26,0.025,1.033,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c4zsxA_.11.pdb,phyer2,,3. 3D - Structure,29,0.0353,3.536,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c6o55B_.10.pdb,phyer2,,3. 3D - Structure,26,0.025,1.027,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/d2jn4a1.9.pdb,phyer2,,3. 3D - Structure,24,0.0232,2.671,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c7bvsB_.7.pdb,phyer2,,3. 3D - Structure,22,0.0347,1.976,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c2e0zA_.5.pdb,phyer2,,3. 3D - Structure,46,0.0636,3.258,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c4b4kK_.4.pdb,phyer2,,3. 3D - Structure,26,0.0299,2.572,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/d1xmpa_.3.pdb,phyer2,,3. 3D - Structure,25,0.0227,1.082,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c3orsD_.2.pdb,phyer2,,3. 3D - Structure,25,0.0228,0.942,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/c4emoB_.1.pdb,phyer2,,3. 3D - Structure,38,0.051,2.479,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/2. SWISS MODEL/03 Structure Assessment .pdb,swiss,,3. 3D - Structure,154,0.2791,2.87,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/2. SWISS MODEL/Domains/Domain (1)/01 (3).pdb,swiss,,3. 3D - Structure,55,0.0588,2.82,0.312
+GFAP,Biomarker for TBI/GFAP/3. 3D - Structure/2. SWISS MODEL/Domains/Domain (1)/Model 2/02.pdb,swiss,,3. 3D - Structure,27,0.0403,3.631,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/NON REFINED/Orion/G938739.pdb,orion,,5. Evaluation,623,0.309,3.478,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/NON REFINED/Orion/F938739.pdb,orion,,5. Evaluation,623,0.309,3.478,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/NON REFINED/Orion/E938739.pdb,orion,,5. Evaluation,152,0.171,2.14,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/NON REFINED/Orion/D938739.pdb,orion,,5. Evaluation,200,0.3056,2.573,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/NON REFINED/Orion/C938739.pdb,orion,,5. Evaluation,76,0.1654,1.749,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/NON REFINED/Galaxy/G921706.pdb,,,5. Evaluation,632,0.3084,3.482,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/NON REFINED/Galaxy/F921706.pdb,,,5. Evaluation,632,0.3084,3.482,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/NON REFINED/Galaxy/E921706.pdb,,,5. Evaluation,210,0.2267,1.595,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/NON REFINED/Galaxy/D921706.pdb,,,5. Evaluation,200,0.3056,2.573,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/NON REFINED/Galaxy/C921706.pdb,,,5. Evaluation,105,0.2314,1.775,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/DEEPREFINER/Robetta/G629961.pdb,robetta,deeprefiner,5. Evaluation,632,0.3337,2.484,0.3115
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/DEEPREFINER/Robetta/F629961.pdb,robetta,deeprefiner,5. Evaluation,632,0.3337,2.484,0.3115
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/DEEPREFINER/Robetta/E629961.pdb,robetta,deeprefiner,5. Evaluation,352,0.3024,3.291,0.3115
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/3DREFINER/Swiss/G156488.pdb,swiss,3drefiner,5. Evaluation,354,0.3073,3.208,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/3DREFINER/Swiss/F156488.pdb,swiss,3drefiner,5. Evaluation,354,0.3073,3.208,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/3DREFINER/Swiss/E156488.pdb,swiss,3drefiner,5. Evaluation,256,0.2679,2.891,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/GALAXYREFINER/Swiss/G772910.pdb,swiss,galaxyrefiner,5. Evaluation,354,0.3073,3.208,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/GALAXYREFINER/Swiss/F772910.pdb,swiss,galaxyrefiner,5. Evaluation,354,0.3073,3.208,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/GALAXYREFINER/Swiss/E772910.pdb,swiss,galaxyrefiner,5. Evaluation,254,0.2655,2.894,0.312
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/MODREFINER/Itasser/G18243.pdb,itasser,modrefiner,5. Evaluation,200,0.3056,2.573,0.3407
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/MODREFINER/Itasser/F18243.pdb,itasser,modrefiner,5. Evaluation,200,0.3056,2.573,0.3407
+GFAP,Biomarker for TBI/GFAP/5. Evaluation/2. TM Alignment/MODREFINER/Itasser/E18243.pdb,itasser,modrefiner,5. Evaluation,156,0.3056,2.573,0.3407

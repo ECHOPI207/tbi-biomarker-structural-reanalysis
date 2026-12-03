@@ -1,0 +1,20 @@
+[
+  {
+    "protein": "GFAP",
+    "n_sequences": 42,
+    "human_sequence_name": "glial_fibrillary_acidic_protein_isoform_2_Homo_sapiens",
+    "alignment_length": 436
+  },
+  {
+    "protein": "S100B",
+    "n_sequences": 42,
+    "human_sequence_name": "Homo_sapiens_S100_calcium_binding_protein_beta_(neural)_partial_synthetic_construct",
+    "alignment_length": 92
+  },
+  {
+    "protein": "UCHL1",
+    "n_sequences": 42,
+    "human_sequence_name": "ubiquitin_carboxyl-terminal_hydrolase_isozyme_L1_Homo_sapiens",
+    "alignment_length": 223
+  }
+]

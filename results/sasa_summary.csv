@@ -1,0 +1,4 @@
+protein,n_residues,total_sasa,buried_pct_0.20,buried_pct_0.25,buried_pct_0.30
+GFAP,432,46707.0,0.0,0.23,1.62
+S100B,92,6583.5,27.17,31.52,35.87
+UCHL1,223,11377.2,48.43,56.95,62.33

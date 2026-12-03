@@ -1,0 +1,47 @@
+protein,source,file,helix_pct,strand_pct,coil_pct,n
+GFAP,PSIPRED/JPred CSV,Biomarker for TBI/GFAP/Secondary Structure/PSIPRED/2fbea32a-30c1-11ec-915d-00163e100d53.csv,16.67,16.67,66.67,6
+GFAP,PSIPRED/JPred CSV,Biomarker for TBI/GFAP/Secondary Structure/JPRED/jp_VUY2mA9/jp_VUY2mA9.coils.csv,0.0,0.0,100.0,508
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/SS_SA/GFAPITASS_refined_5.ss,60.87,4.35,34.78,92
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/SS_SA/GFAPITASS_refined_4.ss,60.87,6.52,32.61,92
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/SS_SA/start.ss,63.04,2.17,34.78,92
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/SS_SA/GFAPITASS_refined_3.ss,63.04,6.52,30.43,92
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/SS_SA/GFAPITASS_refined_2.ss,63.04,6.52,30.43,92
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/ITASS/GFAPITASS/SS_SA/GFAPITASS_refined_1.ss,63.04,4.35,32.61,92
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/SS_SA/GFAP-Alpha_refined_3.ss,72.22,4.4,23.38,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/SS_SA/GFAP-Alpha_refined_4.ss,71.99,4.4,23.61,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/SS_SA/GFAP-Alpha_refined_2.ss,72.22,4.4,23.38,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/SS_SA/GFAP-Alpha_refined_5.ss,72.22,4.4,23.38,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/SS_SA/start.ss,72.45,4.4,23.15,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/AlphaFold/SS_SA/GFAP-Alpha_refined_1.ss,72.45,4.4,23.15,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/SS_SA/GFAP-SWISS_refined_2.ss,88.96,0.0,11.04,154
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/SS_SA/start.ss,88.31,0.0,11.69,154
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/SS_SA/GFAP-SWISS_refined_4.ss,88.96,0.0,11.04,154
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/SS_SA/GFAP-SWISS_refined_3.ss,88.96,0.0,11.04,154
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/SS_SA/GFAP-SWISS_refined_5.ss,88.96,0.0,11.04,154
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/swiss/SS_SA/GFAP-SWISS_refined_1.ss,88.96,0.0,11.04,154
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/SS_SA/GFAP-PHYER_refined_4.ss,95.6,0.0,4.4,91
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/SS_SA/start.ss,95.6,0.0,4.4,91
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/SS_SA/GFAP-PHYER_refined_3.ss,95.6,0.0,4.4,91
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/SS_SA/GFAP-PHYER_refined_5.ss,94.51,0.0,5.49,91
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/SS_SA/GFAP-PHYER_refined_1.ss,94.51,0.0,5.49,91
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/PHYER2/SS_SA/GFAP-PHYER_refined_2.ss,95.6,0.0,4.4,91
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/SS_SA/GFAP-robet_refined_1.ss,80.09,5.32,14.58,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/SS_SA/GFAP-robet_refined_3.ss,80.09,5.32,14.58,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/SS_SA/GFAP-robet_refined_4.ss,80.09,5.32,14.58,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/SS_SA/GFAP-robet_refined_5.ss,80.09,5.32,14.58,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/SS_SA/GFAP-robet_refined_2.ss,80.09,5.32,14.58,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Robetta/SS_SA/start.ss,79.86,5.32,14.81,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/SS_SA/GFAPLOMETS_refined_4.ss,77.49,3.48,19.03,431
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/SS_SA/GFAPLOMETS_refined_5.ss,78.42,3.48,18.1,431
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/SS_SA/GFAPLOMETS_refined_2.ss,77.96,3.48,18.56,431
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/SS_SA/start.ss,75.23,1.85,22.92,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/SS_SA/GFAPLOMETS_refined_3.ss,78.19,3.48,18.33,431
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/4. 3D - Refiner/Deep Refiner/Lomets/GFAPLOMETS/SS_SA/GFAPLOMETS_refined_1.ss,78.42,3.48,18.1,431
+GFAP,PSIPRED/JPred CSV,Biomarker for TBI/GFAP/2. Secondary Structure/JPRED/jp_VUY2mA9/jp_VUY2mA9.coils.csv,0.0,0.0,100.0,508
+GFAP,PSIPRED/JPred CSV,Biomarker for TBI/GFAP/2. Secondary Structure/PSIPRED/2fbea32a-30c1-11ec-915d-00163e100d53.csv,16.67,16.67,66.67,6
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/poing.ss,80.56,0.0,19.44,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/e131a63bf7271f0c/query.ss,78.94,0.0,21.06,432
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/query.ss,93.85,1.62,4.53,309
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (2)/2012fc16669305ac/poing.ss,91.91,0.0,8.09,309
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/poing.ss,22.95,9.84,67.21,61
+GFAP,I-TASSER .ss,Biomarker for TBI/GFAP/3. 3D - Structure/1. Phyer2/Domains/Domain (1)/2f41a4905ddd7995/query.ss,26.23,9.84,63.93,61

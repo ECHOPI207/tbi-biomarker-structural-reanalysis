@@ -1,0 +1,101 @@
+protein,refiner_block,predictor,tm_score_transcribed,gdt_ha_transcribed,qmean_transcribed
+GFAP,3D - Refiner,AlphaFold,0.2399,0.9253,1.66
+GFAP,3D - Refiner,PHYER2,0.5949,0.967,2.14
+GFAP,3D - Refiner,SWISS - MODEL,0.4617,0.9416,2.84
+GFAP,3D - Refiner,GALAXYWEB,0.1014,0.9891,0.93
+GFAP,3D - Refiner,ROBETTA,0.2847,0.9705,3.37
+GFAP,3D - Refiner,ORION,0.1521,Multiple Chain,-0.49
+GFAP,3D - Refiner,I - TASSER,0.2735,0.9317,-5.18
+GFAP,3D - Refiner,LOMETS,0.2446,0.9612,1.2
+GFAP,ModRefiiner,AlphaFold,0.2191,0.9363,1.82
+GFAP,ModRefiiner,PHYER2,0.6038,0.9808,2.34
+GFAP,ModRefiiner,SWISS - MODEL,0.489,0.9708,4.05
+GFAP,ModRefiiner,GALAXYWEB,0.1015,0.9954,0.93
+GFAP,ModRefiiner,ROBETTA,0.2892,0.9757,3.1
+GFAP,ModRefiiner,ORION,0.1507,0.9702,-0.75
+GFAP,ModRefiiner,I - TASSER,0.2716,0.9369,-2.54
+GFAP,ModRefiiner,LOMETS,0.2409,0.9751,1.27
+GFAP,DeepRefiner,AlphaFold,0.2326,0.9427,1.72
+GFAP,DeepRefiner,PHYER2,0.6193,0.9835,2.27
+GFAP,DeepRefiner,SWISS - MODEL,0.4682,0.9481,3.28
+GFAP,DeepRefiner,GALAXYWEB,0.1014,0.9891,0.93
+GFAP,DeepRefiner,ROBETTA,0.2747,0.9815,3.76
+GFAP,DeepRefiner,ORION,0.1521,Multiple Chain,-0.49
+GFAP,DeepRefiner,I - TASSER,0.2513,0.9811,-1.3
+GFAP,DeepRefiner,LOMETS,0.2442,0.982,1.94
+GFAP,GalaxyRefiner,AlphaFold,0.2375,0.9387,3.4
+GFAP,GalaxyRefiner,PHYER2,0.603,1,2.67
+GFAP,GalaxyRefiner,SWISS - MODEL,0.4634,0.9919,3.47
+GFAP,GalaxyRefiner,GALAXYWEB,0.1013,0.9954,1.41
+GFAP,GalaxyRefiner,ROBETTA,0.2832,0.9728,3.15
+GFAP,GalaxyRefiner,ORION,0.1521,Multiple Chain,-0.49
+GFAP,GalaxyRefiner,I - TASSER,0.2744,0.9132,-2.74
+GFAP,GalaxyRefiner,LOMETS,0.2446,0.9682,1.97
+GFAP,3D - Refiner,AlphaFold,0.4145,0.9891,0.96
+GFAP,3D - Refiner,PHYER2,0.3968,0.9348,-0.71
+GFAP,3D - Refiner,SWISS - MODEL,0.4136,The input PDB file contains Multiple Chains,-0.61
+GFAP,3D - Refiner,GALAXYWEB,0.4221,0.9755,0.6
+GFAP,3D - Refiner,ROBETTA,0.4281,0.9973,0.41
+GFAP,3D - Refiner,ORION,0.5936,The input PDB file contains Multiple Chains,-0.36
+GFAP,3D - Refiner,I - TASSER,0.4253,0.9783,-1.64
+GFAP,3D - Refiner,QUARK,0.3841,,-1.82
+GFAP,3D - Refiner,LOMETS,0.4313,0.9837,-0.46
+GFAP,ModRefiiner,AlphaFold,0.4189,0.9946,-0.49
+GFAP,ModRefiiner,PHYER2,0.4011,0.9484,-0.57
+GFAP,ModRefiiner,SWISS - MODEL,0.4222,0.9891,-0.21
+GFAP,ModRefiiner,GALAXYWEB,0.4206,0.9946,-0.84
+GFAP,ModRefiiner,ROBETTA,0.4293,0.981,-0.07
+GFAP,ModRefiiner,ORION,0.5948,0.9944,-0.34
+GFAP,ModRefiiner,I - TASSER,0.4307,0.981,-0.97
+GFAP,ModRefiiner,QUARK,0.1035,0.9832,-0.44
+GFAP,ModRefiiner,LOMETS,0.3932,0.913,-5.37
+GFAP,DeepRefiner,AlphaFold,0.4134,0.9918,0.21
+GFAP,DeepRefiner,PHYER2,0.3787,0.9864,-0.49
+GFAP,DeepRefiner,SWISS - MODEL,0.2809,The input PDB file contains Multiple Chains,0.06
+GFAP,DeepRefiner,GALAXYWEB,0.4221,0.9755,0.6
+GFAP,DeepRefiner,ROBETTA,0.4229,0.9864,0.15
+GFAP,DeepRefiner,ORION,0.3493,The input PDB file contains Multiple Chains,0.05
+GFAP,DeepRefiner,I - TASSER,0.4222,0.981,-0.82
+GFAP,DeepRefiner,QUARK,0.3818,0.9728,-0.54
+GFAP,DeepRefiner,LOMETS,0.4348,0.9945,-1.09
+GFAP,GalaxyRefiner,AlphaFold,0.4141,0.9891,0
+GFAP,GalaxyRefiner,PHYER2,0.4019,0.9158,-0.7
+GFAP,GalaxyRefiner,SWISS - MODEL,0.4136,The input PDB file contains Multiple Chains,-0.61
+GFAP,GalaxyRefiner,GALAXYWEB,0.4109,0.9891,0.09
+GFAP,GalaxyRefiner,ROBETTA,0.4254,0.9864,-0.11
+GFAP,GalaxyRefiner,ORION,0.5936,The input PDB file contains Multiple Chains,-0.36
+GFAP,GalaxyRefiner,I - TASSER,0.4268,0.981,-0.67
+GFAP,GalaxyRefiner,QUARK,0.3901,0.9783,-0.97
+GFAP,GalaxyRefiner,LOMETS,0.4334,0.9783,-0.81
+GFAP,3D - Refiner,AlphaFold,0.1822,0.9933,1.61
+GFAP,3D - Refiner,PHYER2,0.185,0.9877,0.98
+GFAP,3D - Refiner,SWISS - MODEL,0.1862,The input PDB file contains Multiple Chains,-0.25
+GFAP,3D - Refiner,GALAXYWEB,0.1861,0.9854,-0.03
+GFAP,3D - Refiner,ROBETTA,0.1839,0.991,1.92
+GFAP,3D - Refiner,ORION,0.1819,The input PDB file contains Multiple Chains,0.32
+GFAP,3D - Refiner,I - TASSER,0.1847,0.9809,0.7
+GFAP,3D - Refiner,LOMETS,0.1825,0.9922,0.03
+GFAP,ModRefiiner,AlphaFold,0.1827,0.9865,0.28
+GFAP,ModRefiiner,PHYER2,0.1844,0.9832,-0.45
+GFAP,ModRefiiner,SWISS - MODEL,0.1853,0.9877,0.18
+GFAP,ModRefiiner,GALAXYWEB,0.187,0.9854,-0.36
+GFAP,ModRefiiner,ROBETTA,0.1853,0.9865,0.49
+GFAP,ModRefiiner,ORION,0.1809,0.9843,-0.22
+GFAP,ModRefiiner,I - TASSER,0.1844,0.9821,-0.19
+GFAP,ModRefiiner,LOMETS,0.1829,0.9877,-1.03
+GFAP,DeepRefiner,AlphaFold,0.181,0.9989,1.99
+GFAP,DeepRefiner,PHYER2,0.1827,0.9899,1.04
+GFAP,DeepRefiner,SWISS - MODEL,0.1862,The input PDB file contains Multiple Chains,-0.25
+GFAP,DeepRefiner,GALAXYWEB,0.1861,0.9854,-0.03
+GFAP,DeepRefiner,ROBETTA,0.1842,0.991,1.96
+GFAP,DeepRefiner,ORION,0.1548,The input PDB file contains Multiple Chains,1.47
+GFAP,DeepRefiner,I - TASSER,0.1803,0.9933,2.08
+GFAP,DeepRefiner,LOMETS,0.1836,0.9955,0.55
+GFAP,GalaxyRefiner,AlphaFold,0.1828,0.9978,0.64
+GFAP,GalaxyRefiner,PHYER2,0.1851,0.9966,-0.06
+GFAP,GalaxyRefiner,SWISS - MODEL,0.1862,The input PDB file contains Multiple Chains,-0.25
+GFAP,GalaxyRefiner,GALAXYWEB,0.186,0.9865,0.26
+GFAP,GalaxyRefiner,ROBETTA,0.1839,0.9899,1.02
+GFAP,GalaxyRefiner,ORION,0.1819,The input PDB file contains Multiple Chains,0.32
+GFAP,GalaxyRefiner,I - TASSER,0.1849,0.9832,0.53
+GFAP,GalaxyRefiner,LOMETS,0.1835,0.9888,-0.13

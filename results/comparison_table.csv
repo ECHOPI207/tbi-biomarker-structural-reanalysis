@@ -1,0 +1,39 @@
+metric,thesis_value,recomputed_value,agreement,note
+GFAP helix %,65.0,71.99,discrepant,Thesis: PredictProtein sequence prediction. Recomputed: DSSP-lite on AlphaFold model.
+GFAP strand %,6.2,2.31,close,Same method note as helix.
+GFAP coil %,28.7,25.69,close,Same method note as helix.
+GFAP buried % (rSASA<0.25),63.89,0.23,discrepant,"Thesis: PredictProtein accessibility classes. Recomputed: Shrake-Rupley on model; sensitivity 0.20->0.0%, 0.30->1.62%."
+GFAP Ramachandran favoured %,not reported numerically,93.02,n/a,Thesis assessed stereochemistry via SAVES/Ramachandran server plots without a single favoured % in the summary.
+GFAP thesis domains recovered,pfam00038;pfam04732,PF00038;PF04732,match,InterPro member-database signatures (current release) vs thesis CDD/Pfam calls.
+GFAP motif count,4,30,n/a (method differs),Thesis combined PROSITE+MEME+servers; recomputed counts PROSITE pattern hits only.
+GFAP PTM site count,2,not recomputed,n/a,PTM prediction (NetPhos-class servers) not reimplemented; see LIMITATIONS.md.
+S100B helix %,67.39,64.13,close,Thesis: PredictProtein sequence prediction. Recomputed: DSSP-lite on AlphaFold model.
+S100B strand %,0.0,2.17,close,Same method note as helix.
+S100B coil %,32.61,33.7,match,Same method note as helix.
+S100B buried % (rSASA<0.25),66.3,31.52,discrepant,"Thesis: PredictProtein accessibility classes. Recomputed: Shrake-Rupley on model; sensitivity 0.20->27.17%, 0.30->35.87%."
+S100B Ramachandran favoured %,not reported numerically,96.67,n/a,Thesis assessed stereochemistry via SAVES/Ramachandran server plots without a single favoured % in the summary.
+S100B thesis domains recovered,cd05027,cd05027,match,InterPro member-database signatures (current release) vs thesis CDD/Pfam calls.
+S100B motif count,8,4,n/a (method differs),Thesis combined PROSITE+MEME+servers; recomputed counts PROSITE pattern hits only.
+S100B PTM site count,3,not recomputed,n/a,PTM prediction (NetPhos-class servers) not reimplemented; see LIMITATIONS.md.
+UCHL1 helix %,40.81,39.46,match,Thesis: PredictProtein sequence prediction. Recomputed: DSSP-lite on AlphaFold model.
+UCHL1 strand %,17.94,10.76,discrepant,Same method note as helix.
+UCHL1 coil %,41.26,49.78,discrepant,Same method note as helix.
+UCHL1 buried % (rSASA<0.25),57.4,56.95,match,"Thesis: PredictProtein accessibility classes. Recomputed: Shrake-Rupley on model; sensitivity 0.20->48.43%, 0.30->62.33%."
+UCHL1 Ramachandran favoured %,not reported numerically,90.95,n/a,Thesis assessed stereochemistry via SAVES/Ramachandran server plots without a single favoured % in the summary.
+UCHL1 thesis domains recovered,cd09616,cd09616,match,InterPro member-database signatures (current release) vs thesis CDD/Pfam calls.
+UCHL1 motif count,1,11,n/a (method differs),Thesis combined PROSITE+MEME+servers; recomputed counts PROSITE pattern hits only.
+UCHL1 PTM site count,1,not recomputed,n/a,PTM prediction (NetPhos-class servers) not reimplemented; see LIMITATIONS.md.
+UCHL-1 catalytic triad residues (90/161/176),Cys90/His161/Asp176,Cys90=C/His161=H/Asp176=D,match,Direct sequence check on NP_004172.2.
+STRING GFAP-S100B combined score,0.925,0.897,close,"Thesis used STRING v11.5; STRING is a living database, scores drift between releases."
+TM-score > 0.99 for best models,>0.99,"self TM = 1.0, 1.0, 1.0",reinterpreted,"Thesis TM-scores compared top predicted models of the same protein with each other (model agreement), not against an experimental reference. Self TM is 1.0 by construction; cross-protein TM-scores are in tm_score_matrix.csv."
+S100B conserved region 22-38 (thesis entropy 0.0199),22-38,no overlapping low-entropy run,discrepant,"Recomputed: MAFFT of reviewed mammalian orthologs, entropy in bits, runs >=5 residues with H<0.2. Thesis: BioEdit/ClustalW on BLAST homologs."
+GFAP conserved region 367-398 (thesis entropy 0.0),367-398,352-371 (H=0.0084),match,"Recomputed: MAFFT of reviewed mammalian orthologs, entropy in bits, runs >=5 residues with H<0.2. Thesis: BioEdit/ClustalW on BLAST homologs."
+GFAP predictor ranking vs AlphaFold DB reference,AlphaFold and I-TASSER best (thesis),"best: alphafold (median TM 0.5652, n=20); I-TASSER median TM 0.3163",partially supported,"TM-score of thesis-era PDBs vs current AlphaFold DB model; reference favours AlphaFold-lineage models, so I-TASSER's mid-pack position is the informative part. Full table: thesis_predictor_ranking.csv."
+S100B predictor ranking vs AlphaFold DB reference,AlphaFold and I-TASSER best (thesis),"best: alphafold (median TM 0.982, n=3); I-TASSER median TM 0.8712",partially supported,"TM-score of thesis-era PDBs vs current AlphaFold DB model; reference favours AlphaFold-lineage models, so I-TASSER's mid-pack position is the informative part. Full table: thesis_predictor_ranking.csv."
+UCHL1 predictor ranking vs AlphaFold DB reference,AlphaFold and I-TASSER best (thesis),"best: alphafold (median TM 0.9999, n=1); I-TASSER absent",partially supported,"TM-score of thesis-era PDBs vs current AlphaFold DB model; reference favours AlphaFold-lineage models, so I-TASSER's mid-pack position is the informative part. Full table: thesis_predictor_ranking.csv."
+"S100B conserved region 22-38 (thesis MEGA alignment, entropy)","0.0199 (thesis, natural-log units)",0.0286 bits = 0.0198 nats,match,Recomputed from the thesis's own .meg alignment (42 sequences). Thesis entropies are natural-log based; in nats the recomputation matches. The UniProt/MAFFT recomputation (40 mammalian orthologs) gives a higher value (0.184 bits) because the homolog sample differs.
+"GFAP conserved region 367-398 (thesis MEGA alignment, entropy)",0.0000 (thesis),0.0688 bits = 0.0477 nats,close,Near-zero but not exactly zero on the thesis alignment; a few minority residues in 42 sequences. Thesis region 5 boundary/rounding likely reported 0.
+Thesis evaluation workbook traceability,model ranking from RMSD/TM-score/C-score (thesis),"Drive copy: 100 GFAP predictor rows, 3 columns labelled RMSD, no column key",not traceable,The Drive workbook contains GFAP only and three unlabelled RMSD columns; the ranking claim cannot be confirmed or refuted from it. Recomputation from the PDBs themselves is in thesis_predictor_ranking.csv.
+GFAP InterPro signatures 2022 vs current,11 signatures (2022 TSV),10 signatures (current API); lost: PTHR45652:SF9; gained: none,close,"Member-database signatures only; drift is database evolution, not error."
+S100B InterPro signatures 2022 vs current,11 signatures (2022 TSV),11 signatures (current API); lost: none; gained: none,close,"Member-database signatures only; drift is database evolution, not error."
+UCHL-1 InterPro signatures 2022 vs current,8 signatures (2022 TSV),8 signatures (current API); lost: PTHR10589:SF19; gained: PS52048,close,"Member-database signatures only; drift is database evolution, not error."

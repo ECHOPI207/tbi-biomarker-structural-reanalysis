@@ -1,0 +1,46 @@
+protein,prosite_id,accession,description,start,end,matched
+GFAP,ASN_GLYCOSYLATION,PS00001,N-glycosylation site.,303,306,NESL
+GFAP,CAMP_PHOSPHO_SITE,PS00004,cAMP- and cGMP-dependent protein kinase phosphorylation site.,4,7,RRIT
+GFAP,CAMP_PHOSPHO_SITE,PS00004,cAMP- and cGMP-dependent protein kinase phosphorylation site.,79,82,RFAS
+GFAP,CAMP_PHOSPHO_SITE,PS00004,cAMP- and cGMP-dependent protein kinase phosphorylation site.,107,110,KEPT
+GFAP,CAMP_PHOSPHO_SITE,PS00004,cAMP- and cGMP-dependent protein kinase phosphorylation site.,189,192,KIES
+GFAP,CAMP_PHOSPHO_SITE,PS00004,cAMP- and cGMP-dependent protein kinase phosphorylation site.,390,393,RETS
+GFAP,CAMP_PHOSPHO_SITE,PS00004,cAMP- and cGMP-dependent protein kinase phosphorylation site.,397,400,KSVS
+UCHL1,CAMP_PHOSPHO_SITE,PS00004,cAMP- and cGMP-dependent protein kinase phosphorylation site.,15,18,KVLS
+UCHL1,CAMP_PHOSPHO_SITE,PS00004,cAMP- and cGMP-dependent protein kinase phosphorylation site.,202,205,REFT
+GFAP,PKC_PHOSPHO_SITE,PS00005,Protein kinase C phosphorylation site.,68,70,SER
+GFAP,PKC_PHOSPHO_SITE,PS00005,Protein kinase C phosphorylation site.,134,136,SAR
+GFAP,PKC_PHOSPHO_SITE,PS00005,Protein kinase C phosphorylation site.,150,152,TVR
+GFAP,PKC_PHOSPHO_SITE,PS00005,Protein kinase C phosphorylation site.,298,300,SLR
+GFAP,PKC_PHOSPHO_SITE,PS00005,Protein kinase C phosphorylation site.,337,339,SLK
+GFAP,PKC_PHOSPHO_SITE,PS00005,Protein kinase C phosphorylation site.,365,367,TYR
+S100B,PKC_PHOSPHO_SITE,PS00005,Protein kinase C phosphorylation site.,19,21,SGR
+UCHL1,PKC_PHOSPHO_SITE,PS00005,Protein kinase C phosphorylation site.,76,78,SPK
+UCHL1,PKC_PHOSPHO_SITE,PS00005,Protein kinase C phosphorylation site.,121,123,TEK
+UCHL1,PKC_PHOSPHO_SITE,PS00005,Protein kinase C phosphorylation site.,205,207,TER
+GFAP,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,16,19,SSGE
+GFAP,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,48,51,TRVD
+GFAP,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,82,85,SYIE
+GFAP,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,192,195,SLEE
+GFAP,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,240,243,TQYE
+GFAP,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,323,326,SYQE
+GFAP,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,337,340,SLKD
+GFAP,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,392,395,TSLD
+GFAP,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,398,401,SVSE
+GFAP,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,424,427,SKQE
+S100B,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,2,5,SELE
+S100B,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,19,22,SGRE
+UCHL1,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,119,122,SETE
+UCHL1,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,125,128,SPED
+UCHL1,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,188,191,SSED
+UCHL1,CK2_PHOSPHO_SITE,PS00006,Casein kinase II phosphorylation site.,205,208,TERE
+GFAP,MYRISTYL,PS00008,N-myristoylation site.,24,29,GLAPGR
+GFAP,MYRISTYL,PS00008,N-myristoylation site.,34,39,GTRLSL
+GFAP,MYRISTYL,PS00008,N-myristoylation site.,56,61,GALNAG
+GFAP,MYRISTYL,PS00008,N-myristoylation site.,301,306,GTNESL
+UCHL1,MYRISTYL,PS00008,N-myristoylation site.,87,92,GNSCGT
+UCHL1,MYRISTYL,PS00008,N-myristoylation site.,94,99,GLIHAV
+GFAP,AMIDATION,PS00009,Amidation site.,27,30,PGRR
+S100B,EF_HAND_1,PS00018,EF-hand calcium-binding domain.,62,74,DNDGDGECDFQEF
+GFAP,IF_ROD_1,PS00226,Intermediate filament (IF) rod domain signature.,363,371,IATYRKLLE
+GFAP,RIBOSOMAL_S15,PS00362,Ribosomal protein S15 signature.,342,366,MARHLQEYQDLLNVKLALDIEIATY

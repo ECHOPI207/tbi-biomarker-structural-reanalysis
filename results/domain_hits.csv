@@ -1,0 +1,49 @@
+protein,database,accession,signature_name,type,start,end,evalue,in_thesis
+GFAP,cathgene3d,G3DSA:1.20.5.1160,Vasodilator-stimulated phosphoprotein,homologous_superfamily,105,217,,False
+GFAP,cathgene3d,G3DSA:1.20.5.170,,homologous_superfamily,298,377,,False
+GFAP,cathgene3d,G3DSA:1.20.5.500,Single helix bin,homologous_superfamily,229,297,,False
+GFAP,interpro,IPR006821,"Intermediate filament head, DNA-binding domain",domain,6,67,,False
+GFAP,interpro,IPR018039,"Intermediate filament protein, conserved site",conserved_site,363,371,,False
+GFAP,interpro,IPR039008,"Intermediate filament, rod domain",domain,68,377,,False
+GFAP,interpro,IPR050405,Intermediate filament structural protein,family,30,425,,False
+GFAP,pfam,PF00038,Intermediate filament protein,coiled_coil,68,376,,True
+GFAP,pfam,PF04732,Intermediate filament head (DNA binding) region,family,6,67,,True
+GFAP,prosite,PS00226,Intermediate filament (IF) rod domain signature,conserved_site,363,371,,False
+GFAP,profile,PS51842,Intermediate filament (IF) rod domain profile,domain,69,377,,False
+GFAP,panther,PTHR45652,Intermediate filament structural protein,family,30,425,,False
+GFAP,smart,SM01391,Intermediate filament protein,domain,68,376,,False
+GFAP,ssf,SSF64593,"Intermediate filament protein, coiled coil region",homologous_superfamily,68,104,,False
+GFAP,ssf,SSF64593,"Intermediate filament protein, coiled coil region",homologous_superfamily,294,372,,False
+S100B,cdd,cd05027,S-100B,domain,2,89,,True
+S100B,cathgene3d,G3DSA:1.10.238.10,EF-hand,homologous_superfamily,1,92,,False
+S100B,interpro,IPR001751,"S100/Calcium binding protein 7/8-like, conserved site",conserved_site,57,78,,False
+S100B,interpro,IPR002048,EF-hand domain,domain,49,84,,False
+S100B,interpro,IPR011992,EF-hand domain pair,homologous_superfamily,1,92,,False
+S100B,interpro,IPR013787,"S100/CaBP-9k-type, calcium binding, subdomain",domain,4,47,,False
+S100B,interpro,IPR018247,"EF-Hand 1, calcium-binding site",binding_site,62,74,,False
+S100B,interpro,IPR028481,Protein S100-B,family,2,89,,False
+S100B,pfam,PF00036,EF hand domain,domain,54,80,,False
+S100B,pfam,PF01023,S-100/ICaBP type calcium binding domain,domain,4,47,,False
+S100B,prosite,PS00018,EF-hand calcium-binding domain,conserved_site,62,74,,False
+S100B,prosite,PS00303,S-100/ICaBP type calcium binding protein signature,conserved_site,57,78,,False
+S100B,profile,PS50222,EF-hand calcium-binding domain profile,domain,49,84,,False
+S100B,panther,PTHR11639,S100 calcium-binding,family,1,90,,False
+S100B,smart,SM00054,"EF-hand, calcium binding motif",domain,53,81,,False
+S100B,smart,SM01394,S-100/ICaBP type calcium binding domain,domain,4,46,,False
+S100B,ssf,SSF47473,EF-hand,homologous_superfamily,1,89,,False
+UCHL1,cdd,cd09616,Cysteine peptidase C12 containing ubiquitin carboxyl-terminal hydrolase (UCH) families L1 and L3,domain,5,219,,True
+UCHL1,cathgene3d,G3DSA:3.40.532.10,"Peptidase C12, ubiquitin carboxyl-terminal hydrolase",homologous_superfamily,1,223,,False
+UCHL1,interpro,IPR001578,"Peptidase C12, ubiquitin carboxyl-terminal hydrolase",domain,2,221,,False
+UCHL1,interpro,IPR036959,"Peptidase C12, ubiquitin carboxyl-terminal hydrolase superfamily",homologous_superfamily,1,223,,False
+UCHL1,interpro,IPR038765,Papain-like cysteine peptidase superfamily,homologous_superfamily,3,221,,False
+UCHL1,interpro,IPR057254,"Ubiquitin carboxyl-terminal hydrolase family 1, cysteine active-site",conserved_site,84,100,,False
+UCHL1,pfam,PF01088,"Ubiquitin carboxyl-terminal hydrolase, family 1",domain,5,205,,False
+UCHL1,prints,PR00707,UBCTHYDRLASE,family,5,22,,False
+UCHL1,prints,PR00707,UBCTHYDRLASE,family,42,54,,False
+UCHL1,prints,PR00707,UBCTHYDRLASE,family,84,101,,False
+UCHL1,prints,PR00707,UBCTHYDRLASE,family,156,167,,False
+UCHL1,prints,PR00707,UBCTHYDRLASE,family,172,182,,False
+UCHL1,prosite,PS00140,Ubiquitin carboxyl-terminal hydrolase family 1 cysteine active-site,conserved_site,84,100,,False
+UCHL1,profile,PS52048,Ubiquitin carboxyl-terminal hydrolase (UCH) catalytic domain profile,domain,2,221,,False
+UCHL1,panther,PTHR10589,UBIQUITIN CARBOXYL-TERMINAL HYDROLASE,family,3,221,,False
+UCHL1,ssf,SSF54001,Cysteine proteinases,homologous_superfamily,3,221,,False

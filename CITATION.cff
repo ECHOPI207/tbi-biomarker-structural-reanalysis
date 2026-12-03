@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this reanalysis, please cite the original paper."
+title: "TBI Biomarker Structural Reanalysis"
+authors:
+  - family-names: "Mohamed"
+    given-names: "Mohamed Mostafa"
+references:
+  - type: article
+    title: "Integration of proteomics and bioinformatics in traumatic brain injury biomarker discovery"
+    authors:
+      - family-names: "Mohamed"
+        given-names: "Mohamed Mostafa"
+      - family-names: "El-Absawy"
+        given-names: "Elsayed Abdelkhalik Ahmed"
+      - family-names: "Ahmed"
+        given-names: "Hala Mustafa"
+      - family-names: "Hasan"
+        given-names: "Mohamed E."
+    journal: "BioTechnologia"
+    year: 2025
+    volume: 106
+    issue: 2
+    start: 123
+    end: 150
+    doi: "10.5114/bta/202470"

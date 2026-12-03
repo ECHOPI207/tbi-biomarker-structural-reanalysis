@@ -1,0 +1,78 @@
+{
+  "evaluation": {
+    "\u0648\u0631\u0642\u06291": {
+      "rows": 106,
+      "metric_header_row": 1,
+      "rmsd_columns": 3,
+      "header_cells": [
+        "GDT-HA",
+        "RMSD",
+        "MolProbity",
+        "Clash Score",
+        "Aligned Length",
+        "RMSD",
+        "RMSD",
+        "GDTS-TS",
+        "GDT-HA",
+        "TM SCORE",
+        "QMEAN",
+        "QMEAN Z-SCORE",
+        "MOLBROPITY",
+        "CLASH SCORE",
+        "Ramachandran Favoured",
+        "Ramachandran Outliers",
+        "Rotamer Outliers",
+        "Ramachandran Plot",
+        "Predicted Lgscore",
+        "Predicted MaxSub",
+        "Z-score mean",
+        "Z-score stddev",
+        "Z-score RMS",
+        "Overall Quality Factor",
+        "Overall G-factors"
+      ],
+      "rows_with_non_numeric_tm": 0,
+      "extracted_predictor_rows": 100,
+      "proteins_in_sheet": [
+        "GFAP"
+      ]
+    }
+  },
+  "conserved_region:\u0648\u0631\u0642\u06291": {
+    "rows": 11,
+    "first_row": [
+      "Protein Name",
+      "Conserved Region",
+      "",
+      "Consensus sequence",
+      "Segment length",
+      "Average entropy"
+    ]
+  },
+  "secondary_structure:Sheet1 (2)": {
+    "rows": 5,
+    "first_row": [
+      "",
+      "2ry structure (RePROF)",
+      "",
+      "",
+      "Disordered regions (Meta Disorder)",
+      "Relative B-Value (PROFbval)",
+      "",
+      ""
+    ]
+  },
+  "motifs:\u0648\u0631\u0642\u06291": {
+    "rows": 161,
+    "first_row": [
+      "NP_002046.1 glial fibrillary acidic prot",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  }
+}
