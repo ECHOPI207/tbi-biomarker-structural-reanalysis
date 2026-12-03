@@ -88,6 +88,10 @@ recomputed directly:
   PROSITE pattern scan (1,311 patterns; 30/4/11 hits).
 - **Network**: STRING API (H. sapiens) — 3 edges, 109 enrichment rows.
 
+## Workflow
+
+![Workflow](results/figures/workflow.png)
+
 ## How to run
 
 ```bash
