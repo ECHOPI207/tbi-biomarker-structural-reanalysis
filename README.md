@@ -104,6 +104,23 @@ recomputed directly:
   GFAP full length (432 aa) exceeds the API's 400-aa limit (HTTP 413);
   the rod domain (68–376) was folded instead.
 
+## Try the pipeline on your own protein
+
+**Protein Structure Pipeline Explorer** (`app/`) is a Streamlit web app
+that runs this repository's workflow on any protein: enter a UniProt
+accession, paste a sequence, or pick GFAP / S100B / UCHL-1 as worked
+examples. It validates the sequence, fetches InterPro domains and
+CATH/SCOP classification, scans PTM patterns alongside UniProt-curated
+sites, loads an AlphaFold DB model (or folds a pasted sequence with
+ESMFold), computes secondary structure, SASA burial and Ramachandran
+statistics from the coordinates, lists STRING partners, and offers
+CSV/PNG/PDF downloads.
+
+```bash
+pip install -r app/requirements.txt
+streamlit run app/streamlit_app.py
+```
+
 ## Workflow
 
 ![Workflow](results/figures/workflow.png)
