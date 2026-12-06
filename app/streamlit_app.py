@@ -433,6 +433,7 @@ if pdb_text:
         if show_outliers else []
     rsasa_map = {str(r["position"]): r["rsasa"] for r in per_res
                  if r.get("rsasa") is not None}
+    ss_map = {str(r["position"]): r["ss"] for r in per_res}
 
     if color_mode == "AlphaFold pLDDT":
         style_js = "v.setStyle({}, {cartoon: {colorfunc: plddtColor}});"
@@ -441,9 +442,10 @@ if pdb_text:
                   "(confident), **yellow 50–70** (low), **orange <50** "
                   "(very low / disordered).")
     elif color_mode == "Secondary structure":
-        style_js = "v.setStyle({}, {cartoon: {colorscheme: 'ssPyMOL'}});"
-        legend = ("Colour = secondary structure assigned from the model "
-                  "coordinates: helix, sheet and coil in the PyMOL scheme.")
+        style_js = "v.setStyle({}, {cartoon: {colorfunc: ssColor}});"
+        legend = ("Colour = secondary structure computed here from the model "
+                  "coordinates (DSSP-lite, same assignment as section 6): "
+                  "**violet = helix**, **teal = strand**, **grey = coil**.")
     else:
         style_js = "v.setStyle({}, {cartoon: {colorfunc: sasaColor}});"
         legend = ("Colour = solvent exposure from coordinate SASA: "
@@ -467,6 +469,15 @@ if pdb_text:
     <script>
       const pdb = {json.dumps(pdb_text)};
       const rsasa = {json.dumps(rsasa_map)};
+      const ssMap = {json.dumps(ss_map)};
+      function ssColor(atom) {{
+        const s = ssMap[String(atom.resi)];
+        if (s === "H") return "#9B6BFF";
+        if (s === "G") return "#C4B5FD";
+        if (s === "I") return "#7C3AED";
+        if (s === "E") return "#2DD4BF";
+        return "#9CA3AF";
+      }}
       function plddtColor(atom) {{
         const b = atom.b;
         if (b >= 90) return "#0053D6";
