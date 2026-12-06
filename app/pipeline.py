@@ -694,6 +694,90 @@ def chart_composition(comp_pct):
     return fig
 
 
+def chart_linear_track(domains, ptms, per_residue, seq_len):
+    """One horizontal map: InterPro/Pfam domains, curated PTM sites, pLDDT.
+
+    Domains are rectangles on one lane per member database; curated PTM
+    sites are lollipops (pink = experimental evidence, violet = curated
+    without direct experimental evidence); the pLDDT line runs along the
+    top lane so a reader can see at a glance whether a PTM site falls in
+    an ordered domain or a low-confidence region.
+    """
+    import plotly.graph_objects as go
+
+    fig = go.Figure()
+    dbs = []
+    for d in domains or []:
+        if d.get("database") and d["database"] not in dbs:
+            dbs.append(d["database"])
+    dbs = dbs[:7]
+    lane_of = {db: i for i, db in enumerate(dbs)}
+    ptm_lane = len(dbs)
+    plddt_base = len(dbs) + 1.2
+
+    db_colors = ["#8b5cf6", "#2dd4bf", "#f472b6", "#facc15", "#60a5fa",
+                 "#fb923c", "#a3e635"]
+    for d in domains or []:
+        db = d.get("database")
+        if db not in lane_of or d.get("start") is None or d.get("end") is None:
+            continue
+        y = lane_of[db]
+        fig.add_trace(go.Scatter(
+            x=[d["start"], d["end"], d["end"], d["start"], d["start"]],
+            y=[y - 0.32, y - 0.32, y + 0.32, y + 0.32, y - 0.32],
+            fill="toself", mode="lines",
+            line=dict(color=db_colors[y % len(db_colors)], width=1),
+            fillcolor=db_colors[y % len(db_colors)], opacity=0.75,
+            hovertemplate=(f"{d.get('name') or ''}<br>{db} {d.get('accession') or ''}"
+                           f"<br>residues {d['start']}–{d['end']}<extra></extra>"),
+            showlegend=False))
+
+    for p in ptms or []:
+        x = p.get("start")
+        if x is None:
+            continue
+        color = "#f472b6" if p.get("experimental") else "#c4b5fd"
+        fig.add_trace(go.Scatter(
+            x=[x, x], y=[ptm_lane - 0.4, ptm_lane + 0.25], mode="lines",
+            line=dict(color=color, width=1.4), hoverinfo="skip",
+            showlegend=False))
+        fig.add_trace(go.Scatter(
+            x=[x], y=[ptm_lane + 0.32], mode="markers",
+            marker=dict(color=color, size=8, line=dict(color="#0d0a1a", width=1)),
+            hovertemplate=(f"{p.get('feature_type') or 'PTM'} · residue {x}<br>"
+                           f"{p.get('description') or ''}<br>"
+                           f"{'experimental evidence' if p.get('experimental') else 'curated, no direct experimental evidence'}"
+                           "<extra></extra>"),
+            showlegend=False))
+
+    pts = [(r["position"], r["plddt"]) for r in (per_residue or [])
+           if r.get("plddt") is not None]
+    if pts:
+        xs = [p[0] for p in pts]
+        ys = [plddt_base + (p[1] / 100.0) * 0.9 for p in pts]
+        fig.add_trace(go.Scatter(
+            x=xs, y=ys, mode="lines", line=dict(color="#2dd4bf", width=1.6),
+            hovertemplate="residue %{x}<br>pLDDT %{customdata:.1f}<extra></extra>",
+            customdata=[p[1] for p in pts], showlegend=False))
+        for thr, lab in ((90, "90"), (70, "70"), (50, "50")):
+            fig.add_hline(y=plddt_base + (thr / 100.0) * 0.9,
+                          line=dict(color="#4a4370", width=0.6, dash="dot"))
+
+    tickvals = list(range(len(dbs))) + [ptm_lane, plddt_base + 0.45]
+    ticktext = dbs + ["PTM sites", "pLDDT"]
+    fig.update_layout(
+        title="Linear map — domains · PTM sites · pLDDT",
+        xaxis=dict(title="residue position", range=[1, max(seq_len, 2)],
+                   gridcolor="#2a2450", color="#b8b0d8"),
+        yaxis=dict(tickvals=tickvals, ticktext=ticktext,
+                   range=[-0.7, plddt_base + 1.1], gridcolor="#2a2450",
+                   color="#b8b0d8"),
+        plot_bgcolor=DARK, paper_bgcolor=DARK,
+        font=dict(color="#f3f0ff"), height=340,
+        margin=dict(l=110, r=20, t=50, b=45))
+    return fig
+
+
 def fig_to_png_bytes(fig):
     buf = io.BytesIO()
     fig.savefig(buf, format="png", dpi=200, facecolor=DARK, bbox_inches="tight")
