@@ -21,8 +21,13 @@ import streamlit.components.v1 as components
 
 import pipeline as pl
 
+_HERE = os.path.dirname(os.path.abspath(__file__))
+LOGO_MARK = os.path.join(_HERE, "assets", "echo_pi_mark.png")
+LOGO_FULL = os.path.join(_HERE, "assets", "echo_pi_logo.jpg")
+
 st.set_page_config(page_title="Protein Structure Pipeline Explorer",
-                   page_icon="🧬", layout="wide")
+                   page_icon=LOGO_MARK if os.path.exists(LOGO_MARK) else "🧬",
+                   layout="wide")
 
 st.markdown("""
 <style>
@@ -40,21 +45,23 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.title("🧬 Protein Structure Pipeline Explorer")
-st.markdown('<p class="subtitle">Run a thesis-grade structural analysis on any '
-            'protein — the same code-first workflow used to reanalyse the '
-            'GFAP / S100B / UCHL-1 traumatic-brain-injury biomarker study, '
-            'now open to your own sequence.</p>', unsafe_allow_html=True)
-st.caption("Built by **Mohamed Mostafa** · "
-           "[LinkedIn](https://www.linkedin.com/in/mohamed-mostafa-mohamed/) · "
-           "[GitHub](https://github.com/ECHOPI207) · "
-           "companion to Mohamed et al., *BioTechnologia* 2025 "
-           "([DOI 10.5114/bta/202470](https://doi.org/10.5114/bta/202470))")
+_logo_col, _title_col = st.columns([1, 7])
+with _logo_col:
+    if os.path.exists(LOGO_MARK):
+        st.image(LOGO_MARK, width=84)
+with _title_col:
+    st.title("Protein Structure Pipeline Explorer")
+    st.markdown('<p class="subtitle">Run a thesis-grade structural analysis on any '
+                'protein — the same code-first workflow used to reanalyse the '
+                'GFAP / S100B / UCHL-1 traumatic-brain-injury biomarker study, '
+                'now open to your own sequence.</p>', unsafe_allow_html=True)
+    st.caption("An **Echo Pi** tool · built by **Mohamed Mostafa** · "
+               "[LinkedIn](https://www.linkedin.com/in/mohamed-mostafa-mohamed/) · "
+               "[GitHub](https://github.com/ECHOPI207) · "
+               "companion to Mohamed et al., *BioTechnologia* 2025 "
+               "([DOI 10.5114/bta/202470](https://doi.org/10.5114/bta/202470))")
 
 # ------------------------------------------------------- precomputed examples
-
-_HERE = os.path.dirname(os.path.abspath(__file__))
-
 
 @st.cache_data(show_spinner=False)
 def load_examples():
@@ -597,11 +604,16 @@ st.success("Pipeline complete. Every number above was computed or fetched "
 # ------------------------------------------------------------- author + cite
 
 st.divider()
-st.markdown("""
+_fcol1, _fcol2 = st.columns([1, 5])
+with _fcol1:
+    if os.path.exists(LOGO_FULL):
+        st.image(LOGO_FULL, width=120)
+with _fcol2:
+    st.markdown("""
 <div class="author-box">
-<b>Protein Structure Pipeline Explorer</b> — built by <b>Mohamed Mostafa</b>,
-Health Informatics | Bioinformatics &amp; Computational Biology | Biomedical
-Data Science.<br>
+<b>Protein Structure Pipeline Explorer</b> — an <b>Echo Pi</b> tool built by
+<b>Mohamed Mostafa</b>, Health Informatics | Bioinformatics &amp; Computational
+Biology | Biomedical Data Science.<br>
 <a href="https://www.linkedin.com/in/mohamed-mostafa-mohamed/">LinkedIn</a> ·
 <a href="https://github.com/ECHOPI207">GitHub</a> ·
 <a href="https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis">Source code</a><br><br>
