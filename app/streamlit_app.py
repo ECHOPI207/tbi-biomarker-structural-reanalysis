@@ -23,7 +23,7 @@ import pipeline as pl
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 LOGO_MARK = os.path.join(_HERE, "assets", "echo_pi_mark.png")
-LOGO_FULL = os.path.join(_HERE, "assets", "echo_pi_logo.jpg")
+LOGO_FULL = os.path.join(_HERE, "assets", "echo_pi_logo.png")
 
 st.set_page_config(page_title="Protein Structure Pipeline Explorer",
                    page_icon=LOGO_MARK if os.path.exists(LOGO_MARK) else "🧬",
@@ -181,7 +181,11 @@ def show_table(rows, sci_cols=(), drop_empty_cols=True):
                 df[col] = df[col].map(
                     lambda v: "—" if v is None or v == ""
                     or (isinstance(v, float) and v != v) else v)
-    st.dataframe(df, use_container_width=True, hide_index=True)
+    st.dataframe(df, use_container_width=True, hide_index=True,
+                 column_config={
+                     c: st.column_config.TextColumn(width="large")
+                     for c in ("name", "description", "hierarchy")
+                     if c in df.columns})
     return df
 
 

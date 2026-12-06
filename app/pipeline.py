@@ -767,7 +767,8 @@ def chart_linear_track(domains, ptms, per_residue, seq_len):
     ticktext = dbs + ["PTM sites", "pLDDT"]
     fig.update_layout(
         title="Linear map — domains · PTM sites · pLDDT",
-        xaxis=dict(title="residue position", range=[1, max(seq_len, 2)],
+        xaxis=dict(title="residue position",
+                   range=[-max(2, seq_len * 0.015), seq_len + max(2, seq_len * 0.015)],
                    gridcolor="#2a2450", color="#b8b0d8"),
         yaxis=dict(tickvals=tickvals, ticktext=ticktext,
                    range=[-0.7, plddt_base + 1.1], gridcolor="#2a2450",
