@@ -1,0 +1,28 @@
+{
+  "title": "TBI Biomarker Structural Reanalysis",
+  "description": "Reproduction in versioned code of the structural bioinformatics behind Mohamed et al., BioTechnologia 2025 (GFAP, S100B, UCHL-1): 447 thesis-era structure models rescored against AlphaFold DB v6, a 44-row claim audit, evidence-graded PTM analysis, and ESMFold fold comparison. 36 automated tests.",
+  "creators": [
+    {
+      "name": "Mohamed, Mohamed Mostafa",
+      "orcid": "0009-0001-5108-7527"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "keywords": [
+    "traumatic brain injury",
+    "GFAP",
+    "S100B",
+    "UCHL-1",
+    "AlphaFold",
+    "structural bioinformatics",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5114/bta/202470",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
